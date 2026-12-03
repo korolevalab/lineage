@@ -1,0 +1,31 @@
+#!/bin/sh
+# Refuse to commit anything that looks like genotype data, a family tree or a large data file.
+# Two exceptions: the synthetic demo genome in examples/ (gzip, marked on its first line)
+# and a few format example rows in README.md.
+status=0
+GENO='^"?rs[0-9]+"?[,	 ]+"?([0-9]{1,2}|X|Y|MT)"?[,	 ]+"?[0-9]+"?[,	 ]+"?[ACGTID-]{1,2}"?'
+for f in $(git diff --cached --name-only --diff-filter=AM); do
+    case "$f" in
+        data/*) echo "pre-commit: $f is under data/, which stays out of git"; status=1; continue ;;
+    esac
+    size=$(git cat-file -s ":$f")
+    # the app's reference model is built from public AADR data only and may be large
+    if [ "$size" -gt 1000000 ] && [ "$f" != "app/model/model.bin" ]; then
+        echo "pre-commit: $f is larger than 1 MB"; status=1
+    fi
+    case "$f" in
+        examples/*)
+            if ! git show ":$f" | gzip -dc 2>/dev/null | head -1 | grep -q '^# Synthetic demo genome'; then
+                echo "pre-commit: $f in examples/ must be a gzip file written by pipeline/demo_genome.py"; status=1
+            fi
+            continue ;;
+    esac
+    rows=$(git show ":$f" | grep -cE "$GENO")
+    if [ "$rows" -gt 0 ] && ! { [ "$f" = README.md ] && [ "$rows" -le 10 ]; }; then
+        echo "pre-commit: $f contains genotype rows"; status=1
+    fi
+    if git show ":$f" | tr -d '\r' | grep -qE '^0 (HEAD$|@[^@]+@ (INDI|FAM)$)'; then
+        echo "pre-commit: $f looks like a GEDCOM family tree"; status=1
+    fi
+done
+exit $status

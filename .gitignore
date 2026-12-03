@@ -1,0 +1,26 @@
+# Genotypes and anything derived from them never go into git.
+data/
+*.csv
+*.tsv
+*.txt.gz
+*.zip
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.bcf
+*.bref3
+*.bed
+*.bim
+*.fam
+*.pgen
+*.pvar
+*.psam
+*.geno
+*.snp
+*.ind
+*.ged
+*.gedcom
+
+.DS_Store
+__pycache__/
+.venv/

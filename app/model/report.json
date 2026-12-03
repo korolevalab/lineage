@@ -1,0 +1,4052 @@
+{
+ "views": {
+  "world": {
+   "Abkhasian": {
+    "own": 0.9,
+    "region": 1.0,
+    "confused_with": "Georgian"
+   },
+   "Adygei": {
+    "own": 0.45454545454545453,
+    "region": 1.0,
+    "confused_with": "Ingushian"
+   },
+   "Albanian": {
+    "own": 0.0,
+    "region": 0.16666666666666666,
+    "confused_with": "Italian_North"
+   },
+   "Algerian": {
+    "own": 0.7142857142857143,
+    "region": 1.0,
+    "confused_with": "Tunisian"
+   },
+   "Altaian": {
+    "own": 0.9166666666666666,
+    "region": 0.9583333333333334,
+    "confused_with": "Khakass"
+   },
+   "Altaian_Chelkan": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Tubalar"
+   },
+   "Ami": {
+    "own": 0.9,
+    "region": 1.0,
+    "confused_with": "Atayal"
+   },
+   "Armenian": {
+    "own": 0.7142857142857143,
+    "region": 0.8571428571428571,
+    "confused_with": "Georgian"
+   },
+   "Assyrian": {
+    "own": 0.6,
+    "region": 0.6,
+    "confused_with": "Jew_Iranian"
+   },
+   "Atayal": {
+    "own": 0.5555555555555556,
+    "region": 1.0,
+    "confused_with": "Ami"
+   },
+   "Australian": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Nasioi"
+   },
+   "Azeri": {
+    "own": 0.6666666666666666,
+    "region": 0.8333333333333334,
+    "confused_with": "Abkhasian"
+   },
+   "BEB": {
+    "own": 0.9294117647058824,
+    "region": 1.0,
+    "confused_with": "STU"
+   },
+   "Balkar": {
+    "own": 0.2,
+    "region": 1.0,
+    "confused_with": "Karachai"
+   },
+   "Balochi": {
+    "own": 0.3333333333333333,
+    "region": 1.0,
+    "confused_with": "Brahui"
+   },
+   "Bashkir": {
+    "own": 0.33962264150943394,
+    "region": 0.7547169811320755,
+    "confused_with": "Chuvash"
+   },
+   "Basque": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "BedouinA": {
+    "own": 0.28,
+    "region": 0.72,
+    "confused_with": "Egyptian"
+   },
+   "BedouinB": {
+    "own": 0.8421052631578947,
+    "region": 0.9473684210526315,
+    "confused_with": "Yemeni_Highlands"
+   },
+   "Belarusian": {
+    "own": 0.5,
+    "region": 0.9,
+    "confused_with": "Ukrainian_North"
+   },
+   "Besermyan": {
+    "own": 0.8333333333333334,
+    "region": 1.0,
+    "confused_with": "Chuvash"
+   },
+   "Biaka": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Brahui": {
+    "own": 0.5384615384615384,
+    "region": 1.0,
+    "confused_with": "Balochi"
+   },
+   "Bulgarian": {
+    "own": 0.2,
+    "region": 1.0,
+    "confused_with": "Moldavian"
+   },
+   "Burmese": {
+    "own": 0.9090909090909091,
+    "region": 0.9090909090909091,
+    "confused_with": "Yi"
+   },
+   "Burusho": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Buryat": {
+    "own": 0.8055555555555556,
+    "region": 1.0,
+    "confused_with": "Khamnegan"
+   },
+   "CDX": {
+    "own": 0.5434782608695652,
+    "region": 0.8478260869565217,
+    "confused_with": "Dai"
+   },
+   "CEU": {
+    "own": 0.16161616161616163,
+    "region": 0.797979797979798,
+    "confused_with": "English"
+   },
+   "CHB": {
+    "own": 0.27722772277227725,
+    "region": 0.9900990099009901,
+    "confused_with": "Korean"
+   },
+   "CHS": {
+    "own": 0.3235294117647059,
+    "region": 1.0,
+    "confused_with": "She"
+   },
+   "Cambodian": {
+    "own": 0.2,
+    "region": 1.0,
+    "confused_with": "Malay"
+   },
+   "Chechen": {
+    "own": 0.4444444444444444,
+    "region": 1.0,
+    "confused_with": "Lezgin"
+   },
+   "Chukchi": {
+    "own": 0.9583333333333334,
+    "region": 1.0,
+    "confused_with": "Tatar_Siberian"
+   },
+   "Chuvash": {
+    "own": 0.7857142857142857,
+    "region": 1.0,
+    "confused_with": "Tatar_Kazan"
+   },
+   "Circassian": {
+    "own": 0.0,
+    "region": 1.0,
+    "confused_with": "Kabardinian"
+   },
+   "Croatian": {
+    "own": 0.1111111111111111,
+    "region": 0.6666666666666666,
+    "confused_with": "French"
+   },
+   "Cypriot": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Czech": {
+    "own": 0.2,
+    "region": 0.2,
+    "confused_with": "Orcadian"
+   },
+   "Dai": {
+    "own": 0.5,
+    "region": 0.9,
+    "confused_with": "CDX"
+   },
+   "Daur": {
+    "own": 0.7777777777777778,
+    "region": 1.0,
+    "confused_with": "Hezhen"
+   },
+   "Druze": {
+    "own": 0.6904761904761905,
+    "region": 0.9285714285714286,
+    "confused_with": "Lebanese_Christian"
+   },
+   "Dusun": {
+    "own": 0.9090909090909091,
+    "region": 1.0,
+    "confused_with": "Lao"
+   },
+   "ESN": {
+    "own": 0.40404040404040403,
+    "region": 1.0,
+    "confused_with": "YRI"
+   },
+   "Egyptian": {
+    "own": 0.8888888888888888,
+    "region": 0.9444444444444444,
+    "confused_with": "Libyan"
+   },
+   "Emirati": {
+    "own": 0.1,
+    "region": 0.5,
+    "confused_with": "Saudi"
+   },
+   "English": {
+    "own": 0.4,
+    "region": 0.8,
+    "confused_with": "CEU"
+   },
+   "Eskimo_Naukan": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Estonian": {
+    "own": 0.8,
+    "region": 1.0,
+    "confused_with": "FIN"
+   },
+   "Even": {
+    "own": 0.1111111111111111,
+    "region": 0.8888888888888888,
+    "confused_with": "Evenk_Transbaikal"
+   },
+   "Evenk_FarEast": {
+    "own": 0.0,
+    "region": 0.6,
+    "confused_with": "Nanai"
+   },
+   "Evenk_Transbaikal": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "FIN": {
+    "own": 0.4044943820224719,
+    "region": 0.9550561797752809,
+    "confused_with": "Karelian"
+   },
+   "Finnish": {
+    "own": 0.25,
+    "region": 0.875,
+    "confused_with": "FIN"
+   },
+   "French": {
+    "own": 0.3333333333333333,
+    "region": 0.7301587301587301,
+    "confused_with": "Basque"
+   },
+   "GBR": {
+    "own": 0.23076923076923078,
+    "region": 0.8974358974358975,
+    "confused_with": "CEU"
+   },
+   "GIH": {
+    "own": 0.7093023255813954,
+    "region": 1.0,
+    "confused_with": "PJL"
+   },
+   "GWD": {
+    "own": 0.5188679245283019,
+    "region": 1.0,
+    "confused_with": "Mandenka"
+   },
+   "Gagauz": {
+    "own": 0.2222222222222222,
+    "region": 1.0,
+    "confused_with": "Moldavian"
+   },
+   "Georgian": {
+    "own": 0.7727272727272727,
+    "region": 1.0,
+    "confused_with": "Abkhasian"
+   },
+   "Greek": {
+    "own": 0.2631578947368421,
+    "region": 0.631578947368421,
+    "confused_with": "Albanian"
+   },
+   "Han": {
+    "own": 0.1111111111111111,
+    "region": 0.8981481481481481,
+    "confused_with": "CHB"
+   },
+   "Hazara": {
+    "own": 0.8571428571428571,
+    "region": 1.0,
+    "confused_with": "Uyghur"
+   },
+   "Hezhen": {
+    "own": 0.2222222222222222,
+    "region": 0.8888888888888888,
+    "confused_with": "Daur"
+   },
+   "Hungarian": {
+    "own": 0.8,
+    "region": 0.85,
+    "confused_with": "CEU"
+   },
+   "IBS": {
+    "own": 0.4888888888888889,
+    "region": 0.8666666666666667,
+    "confused_with": "Spanish"
+   },
+   "ITU": {
+    "own": 0.5980392156862745,
+    "region": 1.0,
+    "confused_with": "STU"
+   },
+   "Icelandic": {
+    "own": 0.25,
+    "region": 0.8333333333333334,
+    "confused_with": "Norwegian"
+   },
+   "Ingushian": {
+    "own": 0.3,
+    "region": 1.0,
+    "confused_with": "Adygei"
+   },
+   "Iranian": {
+    "own": 0.8918918918918919,
+    "region": 0.8918918918918919,
+    "confused_with": "Azeri"
+   },
+   "Italian_Central": {
+    "own": 0.5625,
+    "region": 1.0,
+    "confused_with": "TSI"
+   },
+   "Italian_North": {
+    "own": 0.425,
+    "region": 0.85,
+    "confused_with": "TSI"
+   },
+   "Italian_South": {
+    "own": 0.6818181818181818,
+    "region": 0.9090909090909091,
+    "confused_with": "Jew_Ashkenazi"
+   },
+   "JPT": {
+    "own": 0.5242718446601942,
+    "region": 1.0,
+    "confused_with": "Japanese"
+   },
+   "Japanese": {
+    "own": 0.4666666666666667,
+    "region": 1.0,
+    "confused_with": "JPT"
+   },
+   "Jew_Ashkenazi": {
+    "own": 0.7142857142857143,
+    "region": 0.7142857142857143,
+    "confused_with": "Sicilian"
+   },
+   "Jew_Georgian": {
+    "own": 0.42857142857142855,
+    "region": 0.7142857142857143,
+    "confused_with": "Jew_Iranian"
+   },
+   "Jew_Iranian": {
+    "own": 0.75,
+    "region": 0.875,
+    "confused_with": "Jew_Georgian"
+   },
+   "Jew_Iraqi": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Jew_Libyan": {
+    "own": 0.4444444444444444,
+    "region": 1.0,
+    "confused_with": "Jew_Tunisian"
+   },
+   "Jew_Moroccan": {
+    "own": 0.8333333333333334,
+    "region": 1.0,
+    "confused_with": "Jew_Turkish"
+   },
+   "Jew_Tunisian": {
+    "own": 0.42857142857142855,
+    "region": 1.0,
+    "confused_with": "Jew_Libyan"
+   },
+   "Jew_Turkish": {
+    "own": 0.875,
+    "region": 1.0,
+    "confused_with": "Jew_Moroccan"
+   },
+   "Jew_Yemenite": {
+    "own": 0.75,
+    "region": 0.75,
+    "confused_with": "Saudi"
+   },
+   "Jordanian": {
+    "own": 0.3333333333333333,
+    "region": 1.0,
+    "confused_with": "Syrian"
+   },
+   "KHV": {
+    "own": 0.40963855421686746,
+    "region": 0.8674698795180723,
+    "confused_with": "Kinh_Vietnamese"
+   },
+   "Kabardinian": {
+    "own": 0.4444444444444444,
+    "region": 1.0,
+    "confused_with": "Kumyk"
+   },
+   "Kalash": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Kalmyk": {
+    "own": 0.8,
+    "region": 0.8,
+    "confused_with": "Mongol"
+   },
+   "Karachai": {
+    "own": 0.18181818181818182,
+    "region": 1.0,
+    "confused_with": "Kabardinian"
+   },
+   "Karakalpak": {
+    "own": 0.42857142857142855,
+    "region": 1.0,
+    "confused_with": "Nogai_Stavropol"
+   },
+   "Karelian": {
+    "own": 0.42857142857142855,
+    "region": 0.9285714285714286,
+    "confused_with": "Veps"
+   },
+   "Karitiana": {
+    "own": 0.7142857142857143,
+    "region": 1.0,
+    "confused_with": "Surui"
+   },
+   "Kazakh": {
+    "own": 0.78125,
+    "region": 1.0,
+    "confused_with": "Karakalpak"
+   },
+   "Kazakh_China": {
+    "own": 0.375,
+    "region": 0.875,
+    "confused_with": "Kalmyk"
+   },
+   "Ket": {
+    "own": 0.061224489795918366,
+    "region": 0.8367346938775511,
+    "confused_with": "Selkup"
+   },
+   "Khakass": {
+    "own": 0.35714285714285715,
+    "region": 0.9285714285714286,
+    "confused_with": "Altaian_Chelkan"
+   },
+   "Khamnegan": {
+    "own": 0.7,
+    "region": 1.0,
+    "confused_with": "Buryat"
+   },
+   "Khanty": {
+    "own": 0.7,
+    "region": 1.0,
+    "confused_with": "Mansi"
+   },
+   "Khmer": {
+    "own": 0.7,
+    "region": 1.0,
+    "confused_with": "Cambodian"
+   },
+   "Khomani": {
+    "own": 0.5454545454545454,
+    "region": 1.0,
+    "confused_with": "Mbuti"
+   },
+   "Kinh_Vietnamese": {
+    "own": 0.16666666666666666,
+    "region": 0.8888888888888888,
+    "confused_with": "KHV"
+   },
+   "Komi_Zyrian": {
+    "own": 0.7,
+    "region": 0.7,
+    "confused_with": "Russian_Archangelsk_Leshukonsky"
+   },
+   "Korean": {
+    "own": 0.6666666666666666,
+    "region": 1.0,
+    "confused_with": "JPT"
+   },
+   "Kumyk": {
+    "own": 0.0,
+    "region": 1.0,
+    "confused_with": "Ossetian"
+   },
+   "Kyrgyz_China": {
+    "own": 0.15384615384615385,
+    "region": 1.0,
+    "confused_with": "Kazakh_China"
+   },
+   "Kyrgyz_Kyrgyzstan": {
+    "own": 0.18181818181818182,
+    "region": 1.0,
+    "confused_with": "Kyrgyz_China"
+   },
+   "LWK": {
+    "own": 0.9891304347826086,
+    "region": 1.0,
+    "confused_with": "Malawi_Chewa"
+   },
+   "Lak": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "Tabasaran"
+   },
+   "Lao": {
+    "own": 0.4,
+    "region": 0.7,
+    "confused_with": "Dai"
+   },
+   "Lebanese_Christian": {
+    "own": 0.8888888888888888,
+    "region": 1.0,
+    "confused_with": "Druze"
+   },
+   "Lebanese_Muslim": {
+    "own": 0.7272727272727273,
+    "region": 1.0,
+    "confused_with": "Druze"
+   },
+   "Lezgin": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "Chechen"
+   },
+   "Libyan": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Lithuanian": {
+    "own": 0.6,
+    "region": 0.9,
+    "confused_with": "Estonian"
+   },
+   "MSL": {
+    "own": 0.7307692307692307,
+    "region": 1.0,
+    "confused_with": "ESN"
+   },
+   "Makrani": {
+    "own": 0.36,
+    "region": 0.96,
+    "confused_with": "Brahui"
+   },
+   "Malawi_Chewa": {
+    "own": 0.9090909090909091,
+    "region": 1.0,
+    "confused_with": "MSL"
+   },
+   "Malay": {
+    "own": 0.5555555555555556,
+    "region": 1.0,
+    "confused_with": "Khmer"
+   },
+   "Maltese": {
+    "own": 0.625,
+    "region": 0.875,
+    "confused_with": "Sicilian"
+   },
+   "Mandenka": {
+    "own": 0.6363636363636364,
+    "region": 1.0,
+    "confused_with": "GWD"
+   },
+   "Mansi": {
+    "own": 0.6666666666666666,
+    "region": 1.0,
+    "confused_with": "Khanty"
+   },
+   "Masai": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Mayan": {
+    "own": 0.47619047619047616,
+    "region": 1.0,
+    "confused_with": "Mixtec"
+   },
+   "Mbuti": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Miao": {
+    "own": 0.4,
+    "region": 1.0,
+    "confused_with": "She"
+   },
+   "Micronesian": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Mixe": {
+    "own": 0.8333333333333334,
+    "region": 1.0,
+    "confused_with": "Piapoco"
+   },
+   "Mixtec": {
+    "own": 0.3,
+    "region": 1.0,
+    "confused_with": "Zapotec"
+   },
+   "Moldavian": {
+    "own": 0.4,
+    "region": 0.9,
+    "confused_with": "Bulgarian"
+   },
+   "Mongol": {
+    "own": 0.6911764705882353,
+    "region": 0.7058823529411765,
+    "confused_with": "Kalmyk"
+   },
+   "Mordovian": {
+    "own": 0.875,
+    "region": 0.875,
+    "confused_with": "Russian"
+   },
+   "Moroccan": {
+    "own": 0.1,
+    "region": 1.0,
+    "confused_with": "Mozabite"
+   },
+   "Mozabite": {
+    "own": 0.17857142857142858,
+    "region": 0.9285714285714286,
+    "confused_with": "Algerian"
+   },
+   "Nanai": {
+    "own": 0.9,
+    "region": 1.0,
+    "confused_with": "Ulchi"
+   },
+   "Nasioi": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Naxi": {
+    "own": 0.2,
+    "region": 1.0,
+    "confused_with": "Yi"
+   },
+   "Nganasan": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Nivh": {
+    "own": 0.9,
+    "region": 1.0,
+    "confused_with": "Ulchi"
+   },
+   "Nogai_Astrakhan": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Karakalpak"
+   },
+   "Nogai_Karachay_Cherkessia": {
+    "own": 0.8888888888888888,
+    "region": 1.0,
+    "confused_with": "Turkmen"
+   },
+   "Nogai_Stavropol": {
+    "own": 0.4,
+    "region": 0.8,
+    "confused_with": "Tatar_Astrakhan"
+   },
+   "Norwegian": {
+    "own": 0.08333333333333333,
+    "region": 0.5833333333333334,
+    "confused_with": "Icelandic"
+   },
+   "Orcadian": {
+    "own": 0.13333333333333333,
+    "region": 0.7333333333333333,
+    "confused_with": "Icelandic"
+   },
+   "Oroqen": {
+    "own": 0.4444444444444444,
+    "region": 0.6666666666666666,
+    "confused_with": "Nanai"
+   },
+   "Ossetian": {
+    "own": 0.125,
+    "region": 1.0,
+    "confused_with": "Adygei"
+   },
+   "PJL": {
+    "own": 0.2413793103448276,
+    "region": 1.0,
+    "confused_with": "Sindhi_Pakistan"
+   },
+   "Palestinian": {
+    "own": 0.41304347826086957,
+    "region": 0.9347826086956522,
+    "confused_with": "Jordanian"
+   },
+   "Papuan": {
+    "own": 0.9411764705882353,
+    "region": 1.0,
+    "confused_with": "Nasioi"
+   },
+   "Pathan": {
+    "own": 0.75,
+    "region": 1.0,
+    "confused_with": "Sindhi_Pakistan"
+   },
+   "Philippines_Tagalog": {
+    "own": 0.4,
+    "region": 1.0,
+    "confused_with": "Lao"
+   },
+   "Piapoco": {
+    "own": 0.5714285714285714,
+    "region": 1.0,
+    "confused_with": "Mixe"
+   },
+   "Pima": {
+    "own": 0.5714285714285714,
+    "region": 1.0,
+    "confused_with": "Zapotec"
+   },
+   "Qiang": {
+    "own": 0.2,
+    "region": 1.0,
+    "confused_with": "Tibetan"
+   },
+   "Quechua": {
+    "own": 0.0,
+    "region": 1.0,
+    "confused_with": "Mayan"
+   },
+   "Romanian": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Bulgarian"
+   },
+   "Russian": {
+    "own": 0.22972972972972974,
+    "region": 0.7972972972972973,
+    "confused_with": "Russian_Archangelsk_Krasnoborsky"
+   },
+   "Russian_Archangelsk_Krasnoborsky": {
+    "own": 0.3333333333333333,
+    "region": 0.3333333333333333,
+    "confused_with": "Mordovian"
+   },
+   "Russian_Archangelsk_Leshukonsky": {
+    "own": 0.2,
+    "region": 0.4,
+    "confused_with": "Komi_Zyrian"
+   },
+   "Russian_Archangelsk_Pinezhsky": {
+    "own": 0.6,
+    "region": 0.6,
+    "confused_with": "Veps"
+   },
+   "STU": {
+    "own": 0.6428571428571429,
+    "region": 1.0,
+    "confused_with": "ITU"
+   },
+   "Saharawi": {
+    "own": 0.625,
+    "region": 1.0,
+    "confused_with": "Moroccan"
+   },
+   "Sardinian": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Saudi": {
+    "own": 0.0,
+    "region": 1.0,
+    "confused_with": "BedouinB"
+   },
+   "Selkup": {
+    "own": 0.5833333333333334,
+    "region": 0.9583333333333334,
+    "confused_with": "Ket"
+   },
+   "Serbian_Serb": {
+    "own": 0.47368421052631576,
+    "region": 0.9473684210526315,
+    "confused_with": "Croatian"
+   },
+   "She": {
+    "own": 0.2,
+    "region": 1.0,
+    "confused_with": "CHS"
+   },
+   "Sicilian": {
+    "own": 0.7272727272727273,
+    "region": 0.8181818181818182,
+    "confused_with": "Jew_Ashkenazi"
+   },
+   "Sindhi_Pakistan": {
+    "own": 0.8235294117647058,
+    "region": 1.0,
+    "confused_with": "Pathan"
+   },
+   "Somali": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Spanish": {
+    "own": 0.4797687861271676,
+    "region": 0.8959537572254336,
+    "confused_with": "IBS"
+   },
+   "Surui": {
+    "own": 0.875,
+    "region": 1.0,
+    "confused_with": "Karitiana"
+   },
+   "Syrian": {
+    "own": 0.2857142857142857,
+    "region": 1.0,
+    "confused_with": "Lebanese_Muslim"
+   },
+   "TSI": {
+    "own": 0.6355140186915887,
+    "region": 0.9345794392523364,
+    "confused_with": "Italian_Central"
+   },
+   "Tabasaran": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Lak"
+   },
+   "Tajik": {
+    "own": 0.9130434782608695,
+    "region": 1.0,
+    "confused_with": "Tajik_Pamiri"
+   },
+   "Tajik_Pamiri": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Tatar_Astrakhan": {
+    "own": 0.5,
+    "region": 0.7,
+    "confused_with": "Bashkir"
+   },
+   "Tatar_Kazan": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Tatar_Mishar": {
+    "own": 0.9,
+    "region": 1.0,
+    "confused_with": "Tatar_Kazan"
+   },
+   "Tatar_Siberian": {
+    "own": 0.8947368421052632,
+    "region": 0.8947368421052632,
+    "confused_with": "Tatar_Astrakhan"
+   },
+   "Thai": {
+    "own": 0.9,
+    "region": 1.0,
+    "confused_with": "KHV"
+   },
+   "Tibetan": {
+    "own": 0.8020833333333334,
+    "region": 1.0,
+    "confused_with": "Tu"
+   },
+   "Tofalar": {
+    "own": 0.9230769230769231,
+    "region": 1.0,
+    "confused_with": "Yakut"
+   },
+   "Tu": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "Yugur"
+   },
+   "Tubalar": {
+    "own": 0.6296296296296297,
+    "region": 1.0,
+    "confused_with": "Altaian_Chelkan"
+   },
+   "Tujia": {
+    "own": 0.1,
+    "region": 1.0,
+    "confused_with": "Han"
+   },
+   "Tunisian": {
+    "own": 0.625,
+    "region": 1.0,
+    "confused_with": "Algerian"
+   },
+   "Turkish": {
+    "own": 0.6458333333333334,
+    "region": 0.6875,
+    "confused_with": "Azeri"
+   },
+   "Turkmen": {
+    "own": 0.3333333333333333,
+    "region": 1.0,
+    "confused_with": "Nogai_Karachay_Cherkessia"
+   },
+   "Tuvinian": {
+    "own": 0.8333333333333334,
+    "region": 0.9814814814814815,
+    "confused_with": "Buryat"
+   },
+   "Udmurt": {
+    "own": 0.8,
+    "region": 1.0,
+    "confused_with": "Besermyan"
+   },
+   "Ukrainian": {
+    "own": 0.46153846153846156,
+    "region": 0.6923076923076923,
+    "confused_with": "Icelandic"
+   },
+   "Ukrainian_North": {
+    "own": 0.25,
+    "region": 0.875,
+    "confused_with": "Belarusian"
+   },
+   "Ulchi": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "Nivh"
+   },
+   "Uyghur": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "Uzbek"
+   },
+   "Uzbek": {
+    "own": 0.44,
+    "region": 1.0,
+    "confused_with": "Turkmen"
+   },
+   "Veps": {
+    "own": 0.3,
+    "region": 0.6,
+    "confused_with": "Russian_Archangelsk_Pinezhsky"
+   },
+   "Xibo": {
+    "own": 0.6666666666666666,
+    "region": 0.8888888888888888,
+    "confused_with": "Daur"
+   },
+   "YRI": {
+    "own": 0.4954954954954955,
+    "region": 1.0,
+    "confused_with": "ESN"
+   },
+   "Yakut": {
+    "own": 0.9,
+    "region": 1.0,
+    "confused_with": "Tuvinian"
+   },
+   "Yemeni_Highlands": {
+    "own": 0.6896551724137931,
+    "region": 0.7931034482758621,
+    "confused_with": "Jew_Yemenite"
+   },
+   "Yi": {
+    "own": 0.7,
+    "region": 1.0,
+    "confused_with": "Naxi"
+   },
+   "Yugur": {
+    "own": 0.0625,
+    "region": 1.0,
+    "confused_with": "Yi"
+   },
+   "Yukagir_Tundra": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Evenk_Transbaikal"
+   },
+   "Zapotec": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Mixtec"
+   }
+  },
+  "west_eurasia": {
+   "Abkhasian": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Adygei": {
+    "own": 0.5454545454545454,
+    "region": 1.0,
+    "confused_with": "Kabardinian"
+   },
+   "Albanian": {
+    "own": 0.16666666666666666,
+    "region": 0.3333333333333333,
+    "confused_with": "Greek"
+   },
+   "Algerian": {
+    "own": 0.5714285714285714,
+    "region": 1.0,
+    "confused_with": "Tunisian"
+   },
+   "Armenian": {
+    "own": 0.8571428571428571,
+    "region": 0.8571428571428571,
+    "confused_with": "Jew_Iranian"
+   },
+   "Assyrian": {
+    "own": 0.5333333333333333,
+    "region": 0.5333333333333333,
+    "confused_with": "Jew_Georgian"
+   },
+   "Azeri": {
+    "own": 0.5833333333333334,
+    "region": 0.5833333333333334,
+    "confused_with": "Iranian"
+   },
+   "Balkar": {
+    "own": 0.2,
+    "region": 1.0,
+    "confused_with": "Circassian"
+   },
+   "Bashkir": {
+    "own": 0.22641509433962265,
+    "region": 1.0,
+    "confused_with": "Tatar_Astrakhan"
+   },
+   "Basque": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "BedouinA": {
+    "own": 0.52,
+    "region": 0.76,
+    "confused_with": "Egyptian"
+   },
+   "BedouinB": {
+    "own": 0.9473684210526315,
+    "region": 1.0,
+    "confused_with": "Saudi"
+   },
+   "Belarusian": {
+    "own": 0.2,
+    "region": 0.9,
+    "confused_with": "Ukrainian_North"
+   },
+   "Besermyan": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Udmurt"
+   },
+   "Bulgarian": {
+    "own": 0.1,
+    "region": 1.0,
+    "confused_with": "Romanian"
+   },
+   "CEU": {
+    "own": 0.30303030303030304,
+    "region": 0.9797979797979798,
+    "confused_with": "GBR"
+   },
+   "Chechen": {
+    "own": 0.6666666666666666,
+    "region": 1.0,
+    "confused_with": "Tabasaran"
+   },
+   "Chuvash": {
+    "own": 0.7142857142857143,
+    "region": 1.0,
+    "confused_with": "Udmurt"
+   },
+   "Circassian": {
+    "own": 0.2222222222222222,
+    "region": 1.0,
+    "confused_with": "Kabardinian"
+   },
+   "Croatian": {
+    "own": 0.4444444444444444,
+    "region": 1.0,
+    "confused_with": "Serbian_Serb"
+   },
+   "Cypriot": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Czech": {
+    "own": 0.8,
+    "region": 1.0,
+    "confused_with": "Hungarian"
+   },
+   "Druze": {
+    "own": 0.6666666666666666,
+    "region": 0.8571428571428571,
+    "confused_with": "Jew_Iraqi"
+   },
+   "Egyptian": {
+    "own": 0.8888888888888888,
+    "region": 0.9444444444444444,
+    "confused_with": "Libyan"
+   },
+   "Emirati": {
+    "own": 0.2,
+    "region": 0.8,
+    "confused_with": "Saudi"
+   },
+   "English": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "CEU"
+   },
+   "Estonian": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "Lithuanian"
+   },
+   "FIN": {
+    "own": 0.48314606741573035,
+    "region": 0.9887640449438202,
+    "confused_with": "Karelian"
+   },
+   "Finnish": {
+    "own": 0.375,
+    "region": 0.75,
+    "confused_with": "Russian_Archangelsk_Krasnoborsky"
+   },
+   "French": {
+    "own": 0.5396825396825397,
+    "region": 0.9206349206349206,
+    "confused_with": "English"
+   },
+   "GBR": {
+    "own": 0.28205128205128205,
+    "region": 1.0,
+    "confused_with": "Orcadian"
+   },
+   "Gagauz": {
+    "own": 0.5555555555555556,
+    "region": 1.0,
+    "confused_with": "Bulgarian"
+   },
+   "Georgian": {
+    "own": 0.5909090909090909,
+    "region": 1.0,
+    "confused_with": "Abkhasian"
+   },
+   "Greek": {
+    "own": 0.15789473684210525,
+    "region": 0.3684210526315789,
+    "confused_with": "Albanian"
+   },
+   "Hungarian": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "Czech"
+   },
+   "IBS": {
+    "own": 0.4888888888888889,
+    "region": 0.9111111111111111,
+    "confused_with": "Spanish"
+   },
+   "Icelandic": {
+    "own": 0.4166666666666667,
+    "region": 1.0,
+    "confused_with": "Norwegian"
+   },
+   "Ingushian": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Adygei"
+   },
+   "Iranian": {
+    "own": 0.7837837837837838,
+    "region": 0.7837837837837838,
+    "confused_with": "Azeri"
+   },
+   "Italian_Central": {
+    "own": 0.625,
+    "region": 0.9375,
+    "confused_with": "TSI"
+   },
+   "Italian_North": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "TSI"
+   },
+   "Italian_South": {
+    "own": 0.6363636363636364,
+    "region": 0.9090909090909091,
+    "confused_with": "Maltese"
+   },
+   "Jew_Ashkenazi": {
+    "own": 0.7142857142857143,
+    "region": 0.7142857142857143,
+    "confused_with": "Maltese"
+   },
+   "Jew_Georgian": {
+    "own": 0.42857142857142855,
+    "region": 0.5714285714285714,
+    "confused_with": "Assyrian"
+   },
+   "Jew_Iranian": {
+    "own": 0.5,
+    "region": 0.75,
+    "confused_with": "Assyrian"
+   },
+   "Jew_Iraqi": {
+    "own": 0.8333333333333334,
+    "region": 1.0,
+    "confused_with": "Jew_Iranian"
+   },
+   "Jew_Libyan": {
+    "own": 0.2222222222222222,
+    "region": 1.0,
+    "confused_with": "Jew_Tunisian"
+   },
+   "Jew_Moroccan": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Jew_Tunisian": {
+    "own": 0.2857142857142857,
+    "region": 1.0,
+    "confused_with": "Jew_Libyan"
+   },
+   "Jew_Turkish": {
+    "own": 0.75,
+    "region": 1.0,
+    "confused_with": "Jew_Moroccan"
+   },
+   "Jew_Yemenite": {
+    "own": 0.75,
+    "region": 0.75,
+    "confused_with": "Yemeni_Highlands"
+   },
+   "Jordanian": {
+    "own": 0.5555555555555556,
+    "region": 1.0,
+    "confused_with": "Syrian"
+   },
+   "Kabardinian": {
+    "own": 0.4444444444444444,
+    "region": 1.0,
+    "confused_with": "Circassian"
+   },
+   "Karachai": {
+    "own": 0.8181818181818182,
+    "region": 1.0,
+    "confused_with": "Kabardinian"
+   },
+   "Karelian": {
+    "own": 0.42857142857142855,
+    "region": 1.0,
+    "confused_with": "Veps"
+   },
+   "Komi_Zyrian": {
+    "own": 0.8,
+    "region": 0.8,
+    "confused_with": "Russian_Archangelsk_Leshukonsky"
+   },
+   "Kumyk": {
+    "own": 0.6666666666666666,
+    "region": 1.0,
+    "confused_with": "Kabardinian"
+   },
+   "Lak": {
+    "own": 0.8,
+    "region": 1.0,
+    "confused_with": "Tabasaran"
+   },
+   "Lebanese_Christian": {
+    "own": 0.7777777777777778,
+    "region": 0.8888888888888888,
+    "confused_with": "Jew_Iraqi"
+   },
+   "Lebanese_Muslim": {
+    "own": 0.8181818181818182,
+    "region": 1.0,
+    "confused_with": "Lebanese_Christian"
+   },
+   "Lezgin": {
+    "own": 0.8,
+    "region": 1.0,
+    "confused_with": "Chechen"
+   },
+   "Libyan": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Lithuanian": {
+    "own": 0.8,
+    "region": 1.0,
+    "confused_with": "Estonian"
+   },
+   "Maltese": {
+    "own": 0.5,
+    "region": 0.75,
+    "confused_with": "Sicilian"
+   },
+   "Moldavian": {
+    "own": 0.2,
+    "region": 1.0,
+    "confused_with": "Bulgarian"
+   },
+   "Mordovian": {
+    "own": 0.875,
+    "region": 0.875,
+    "confused_with": "Russian"
+   },
+   "Moroccan": {
+    "own": 0.4,
+    "region": 1.0,
+    "confused_with": "Tunisian"
+   },
+   "Mozabite": {
+    "own": 0.8928571428571429,
+    "region": 1.0,
+    "confused_with": "Saharawi"
+   },
+   "Norwegian": {
+    "own": 0.4166666666666667,
+    "region": 0.9166666666666666,
+    "confused_with": "Icelandic"
+   },
+   "Orcadian": {
+    "own": 0.4,
+    "region": 1.0,
+    "confused_with": "GBR"
+   },
+   "Ossetian": {
+    "own": 0.4375,
+    "region": 1.0,
+    "confused_with": "Adygei"
+   },
+   "Palestinian": {
+    "own": 0.5434782608695652,
+    "region": 0.9347826086956522,
+    "confused_with": "Jordanian"
+   },
+   "Romanian": {
+    "own": 0.4,
+    "region": 1.0,
+    "confused_with": "Bulgarian"
+   },
+   "Russian": {
+    "own": 0.22972972972972974,
+    "region": 0.8243243243243243,
+    "confused_with": "Russian_Archangelsk_Krasnoborsky"
+   },
+   "Russian_Archangelsk_Krasnoborsky": {
+    "own": 0.5,
+    "region": 0.6666666666666666,
+    "confused_with": "Mordovian"
+   },
+   "Russian_Archangelsk_Leshukonsky": {
+    "own": 0.2,
+    "region": 0.6,
+    "confused_with": "Russian_Archangelsk_Pinezhsky"
+   },
+   "Russian_Archangelsk_Pinezhsky": {
+    "own": 0.8,
+    "region": 1.0,
+    "confused_with": "Russian_Archangelsk_Leshukonsky"
+   },
+   "Saharawi": {
+    "own": 0.875,
+    "region": 1.0,
+    "confused_with": "Moroccan"
+   },
+   "Sardinian": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Saudi": {
+    "own": 0.7142857142857143,
+    "region": 0.8571428571428571,
+    "confused_with": "Jew_Yemenite"
+   },
+   "Serbian_Serb": {
+    "own": 0.21052631578947367,
+    "region": 1.0,
+    "confused_with": "Croatian"
+   },
+   "Sicilian": {
+    "own": 0.5454545454545454,
+    "region": 0.7272727272727273,
+    "confused_with": "Jew_Ashkenazi"
+   },
+   "Spanish": {
+    "own": 0.5953757225433526,
+    "region": 1.0,
+    "confused_with": "IBS"
+   },
+   "Syrian": {
+    "own": 0.42857142857142855,
+    "region": 1.0,
+    "confused_with": "Lebanese_Muslim"
+   },
+   "TSI": {
+    "own": 0.7663551401869159,
+    "region": 0.9906542056074766,
+    "confused_with": "Italian_Central"
+   },
+   "Tabasaran": {
+    "own": 0.4,
+    "region": 1.0,
+    "confused_with": "Chechen"
+   },
+   "Tatar_Astrakhan": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "Bashkir"
+   },
+   "Tatar_Kazan": {
+    "own": 0.9230769230769231,
+    "region": 1.0,
+    "confused_with": "Tatar_Mishar"
+   },
+   "Tatar_Mishar": {
+    "own": 0.9,
+    "region": 1.0,
+    "confused_with": "Tatar_Kazan"
+   },
+   "Tunisian": {
+    "own": 0.625,
+    "region": 1.0,
+    "confused_with": "Libyan"
+   },
+   "Turkish": {
+    "own": 0.625,
+    "region": 0.6458333333333334,
+    "confused_with": "Azeri"
+   },
+   "Udmurt": {
+    "own": 0.8,
+    "region": 1.0,
+    "confused_with": "Besermyan"
+   },
+   "Ukrainian": {
+    "own": 0.5384615384615384,
+    "region": 0.7692307692307693,
+    "confused_with": "Czech"
+   },
+   "Ukrainian_North": {
+    "own": 0.125,
+    "region": 1.0,
+    "confused_with": "Belarusian"
+   },
+   "Veps": {
+    "own": 0.7,
+    "region": 0.9,
+    "confused_with": "Karelian"
+   },
+   "Yemeni_Highlands": {
+    "own": 0.8620689655172413,
+    "region": 0.896551724137931,
+    "confused_with": "Jew_Yemenite"
+   }
+  },
+  "north_eurasia": {
+   "Abkhasian": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Adygei": {
+    "own": 0.30303030303030304,
+    "region": 1.0,
+    "confused_with": "Ingushian"
+   },
+   "Albanian": {
+    "own": 0.8333333333333334,
+    "region": 1.0,
+    "confused_with": "Moldavian"
+   },
+   "Altaian": {
+    "own": 0.9166666666666666,
+    "region": 1.0,
+    "confused_with": "Khakass"
+   },
+   "Altaian_Chelkan": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Tubalar"
+   },
+   "Armenian": {
+    "own": 0.9285714285714286,
+    "region": 1.0,
+    "confused_with": "Georgian"
+   },
+   "Azeri": {
+    "own": 0.5833333333333334,
+    "region": 1.0,
+    "confused_with": "Balkar"
+   },
+   "Balkar": {
+    "own": 0.0,
+    "region": 1.0,
+    "confused_with": "Karachai"
+   },
+   "Bashkir": {
+    "own": 0.33962264150943394,
+    "region": 0.7358490566037735,
+    "confused_with": "Chuvash"
+   },
+   "Basque": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Belarusian": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "Ukrainian_North"
+   },
+   "Besermyan": {
+    "own": 0.8333333333333334,
+    "region": 1.0,
+    "confused_with": "Udmurt"
+   },
+   "Bulgarian": {
+    "own": 0.1,
+    "region": 1.0,
+    "confused_with": "Moldavian"
+   },
+   "Buryat": {
+    "own": 0.8055555555555556,
+    "region": 0.9722222222222222,
+    "confused_with": "Khamnegan"
+   },
+   "CEU": {
+    "own": 0.21212121212121213,
+    "region": 0.9292929292929293,
+    "confused_with": "GBR"
+   },
+   "Chechen": {
+    "own": 0.6666666666666666,
+    "region": 1.0,
+    "confused_with": "Lezgin"
+   },
+   "Chukchi": {
+    "own": 0.9583333333333334,
+    "region": 1.0,
+    "confused_with": "Tatar_Siberian"
+   },
+   "Chuvash": {
+    "own": 0.9285714285714286,
+    "region": 1.0,
+    "confused_with": "Tatar_Kazan"
+   },
+   "Circassian": {
+    "own": 0.0,
+    "region": 1.0,
+    "confused_with": "Kabardinian"
+   },
+   "Croatian": {
+    "own": 0.3333333333333333,
+    "region": 1.0,
+    "confused_with": "Serbian_Serb"
+   },
+   "Czech": {
+    "own": 0.7,
+    "region": 0.9,
+    "confused_with": "Hungarian"
+   },
+   "English": {
+    "own": 0.3,
+    "region": 1.0,
+    "confused_with": "GBR"
+   },
+   "Eskimo_Naukan": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Estonian": {
+    "own": 0.6,
+    "region": 0.9,
+    "confused_with": "Lithuanian"
+   },
+   "Even": {
+    "own": 0.1111111111111111,
+    "region": 0.7777777777777778,
+    "confused_with": "Evenk_Transbaikal"
+   },
+   "Evenk_FarEast": {
+    "own": 0.2,
+    "region": 0.8,
+    "confused_with": "Nanai"
+   },
+   "Evenk_Transbaikal": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "FIN": {
+    "own": 0.651685393258427,
+    "region": 0.9550561797752809,
+    "confused_with": "Karelian"
+   },
+   "Finnish": {
+    "own": 0.25,
+    "region": 0.875,
+    "confused_with": "Veps"
+   },
+   "French": {
+    "own": 0.6031746031746031,
+    "region": 0.9523809523809523,
+    "confused_with": "Basque"
+   },
+   "GBR": {
+    "own": 0.2564102564102564,
+    "region": 1.0,
+    "confused_with": "Orcadian"
+   },
+   "Gagauz": {
+    "own": 0.4444444444444444,
+    "region": 1.0,
+    "confused_with": "Bulgarian"
+   },
+   "Georgian": {
+    "own": 0.7727272727272727,
+    "region": 1.0,
+    "confused_with": "Armenian"
+   },
+   "Hazara": {
+    "own": 0.7142857142857143,
+    "region": 1.0,
+    "confused_with": "Uyghur"
+   },
+   "Hungarian": {
+    "own": 0.65,
+    "region": 0.95,
+    "confused_with": "Czech"
+   },
+   "Icelandic": {
+    "own": 0.4166666666666667,
+    "region": 1.0,
+    "confused_with": "Norwegian"
+   },
+   "Ingushian": {
+    "own": 0.3,
+    "region": 1.0,
+    "confused_with": "Adygei"
+   },
+   "Kabardinian": {
+    "own": 0.4444444444444444,
+    "region": 0.8888888888888888,
+    "confused_with": "Kumyk"
+   },
+   "Kalmyk": {
+    "own": 0.9,
+    "region": 0.9,
+    "confused_with": "Buryat"
+   },
+   "Karachai": {
+    "own": 0.45454545454545453,
+    "region": 1.0,
+    "confused_with": "Ossetian"
+   },
+   "Karakalpak": {
+    "own": 0.42857142857142855,
+    "region": 1.0,
+    "confused_with": "Nogai_Astrakhan"
+   },
+   "Karelian": {
+    "own": 0.21428571428571427,
+    "region": 1.0,
+    "confused_with": "Veps"
+   },
+   "Kazakh": {
+    "own": 0.765625,
+    "region": 1.0,
+    "confused_with": "Karakalpak"
+   },
+   "Kazakh_China": {
+    "own": 0.375,
+    "region": 1.0,
+    "confused_with": "Kalmyk"
+   },
+   "Ket": {
+    "own": 0.673469387755102,
+    "region": 0.8367346938775511,
+    "confused_with": "Selkup"
+   },
+   "Khakass": {
+    "own": 0.7142857142857143,
+    "region": 0.9285714285714286,
+    "confused_with": "Altaian"
+   },
+   "Khamnegan": {
+    "own": 0.7,
+    "region": 1.0,
+    "confused_with": "Buryat"
+   },
+   "Khanty": {
+    "own": 0.7,
+    "region": 1.0,
+    "confused_with": "Mansi"
+   },
+   "Komi_Zyrian": {
+    "own": 0.9,
+    "region": 0.9,
+    "confused_with": "Russian_Archangelsk_Leshukonsky"
+   },
+   "Kumyk": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Circassian"
+   },
+   "Kyrgyz_China": {
+    "own": 0.23076923076923078,
+    "region": 1.0,
+    "confused_with": "Kazakh_China"
+   },
+   "Kyrgyz_Kyrgyzstan": {
+    "own": 0.36363636363636365,
+    "region": 1.0,
+    "confused_with": "Kyrgyz_China"
+   },
+   "Lak": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "Tabasaran"
+   },
+   "Lezgin": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "Chechen"
+   },
+   "Lithuanian": {
+    "own": 0.7,
+    "region": 0.9,
+    "confused_with": "Estonian"
+   },
+   "Mansi": {
+    "own": 0.6666666666666666,
+    "region": 1.0,
+    "confused_with": "Khanty"
+   },
+   "Moldavian": {
+    "own": 0.3,
+    "region": 1.0,
+    "confused_with": "Bulgarian"
+   },
+   "Mordovian": {
+    "own": 0.9375,
+    "region": 0.9375,
+    "confused_with": "Russian"
+   },
+   "Nanai": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Nganasan": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Nivh": {
+    "own": 0.9,
+    "region": 1.0,
+    "confused_with": "Ulchi"
+   },
+   "Nogai_Astrakhan": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Karakalpak"
+   },
+   "Nogai_Karachay_Cherkessia": {
+    "own": 0.5555555555555556,
+    "region": 1.0,
+    "confused_with": "Tajik"
+   },
+   "Nogai_Stavropol": {
+    "own": 0.4,
+    "region": 0.8,
+    "confused_with": "Tatar_Astrakhan"
+   },
+   "Norwegian": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Icelandic"
+   },
+   "Orcadian": {
+    "own": 0.26666666666666666,
+    "region": 1.0,
+    "confused_with": "GBR"
+   },
+   "Ossetian": {
+    "own": 0.3125,
+    "region": 1.0,
+    "confused_with": "Karachai"
+   },
+   "Romanian": {
+    "own": 0.7,
+    "region": 1.0,
+    "confused_with": "Croatian"
+   },
+   "Russian": {
+    "own": 0.20270270270270271,
+    "region": 0.8108108108108109,
+    "confused_with": "Belarusian"
+   },
+   "Russian_Archangelsk_Krasnoborsky": {
+    "own": 0.5,
+    "region": 0.5,
+    "confused_with": "Mordovian"
+   },
+   "Russian_Archangelsk_Leshukonsky": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "Russian_Archangelsk_Pinezhsky"
+   },
+   "Russian_Archangelsk_Pinezhsky": {
+    "own": 0.8,
+    "region": 0.8,
+    "confused_with": "Veps"
+   },
+   "Selkup": {
+    "own": 0.8333333333333334,
+    "region": 0.9583333333333334,
+    "confused_with": "Even"
+   },
+   "Serbian_Serb": {
+    "own": 0.47368421052631576,
+    "region": 1.0,
+    "confused_with": "Croatian"
+   },
+   "Tabasaran": {
+    "own": 0.6,
+    "region": 1.0,
+    "confused_with": "Lak"
+   },
+   "Tajik": {
+    "own": 0.8260869565217391,
+    "region": 1.0,
+    "confused_with": "Tajik_Pamiri"
+   },
+   "Tajik_Pamiri": {
+    "own": 0.9,
+    "region": 1.0,
+    "confused_with": "Tajik"
+   },
+   "Tatar_Astrakhan": {
+    "own": 0.5,
+    "region": 0.7,
+    "confused_with": "Bashkir"
+   },
+   "Tatar_Kazan": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Tatar_Mishar": {
+    "own": 0.9,
+    "region": 1.0,
+    "confused_with": "Tatar_Kazan"
+   },
+   "Tatar_Siberian": {
+    "own": 0.9473684210526315,
+    "region": 0.9473684210526315,
+    "confused_with": "Bashkir"
+   },
+   "Tofalar": {
+    "own": 0.9615384615384616,
+    "region": 1.0,
+    "confused_with": "Tuvinian"
+   },
+   "Tubalar": {
+    "own": 0.5925925925925926,
+    "region": 1.0,
+    "confused_with": "Altaian_Chelkan"
+   },
+   "Turkmen": {
+    "own": 0.3333333333333333,
+    "region": 1.0,
+    "confused_with": "Nogai_Karachay_Cherkessia"
+   },
+   "Tuvinian": {
+    "own": 0.9259259259259259,
+    "region": 0.9814814814814815,
+    "confused_with": "Buryat"
+   },
+   "Udmurt": {
+    "own": 0.8,
+    "region": 1.0,
+    "confused_with": "Besermyan"
+   },
+   "Ukrainian": {
+    "own": 0.6153846153846154,
+    "region": 0.8461538461538461,
+    "confused_with": "Czech"
+   },
+   "Ukrainian_North": {
+    "own": 0.25,
+    "region": 0.875,
+    "confused_with": "Belarusian"
+   },
+   "Ulchi": {
+    "own": 0.64,
+    "region": 1.0,
+    "confused_with": "Nanai"
+   },
+   "Uyghur": {
+    "own": 0.3,
+    "region": 1.0,
+    "confused_with": "Uzbek"
+   },
+   "Uzbek": {
+    "own": 0.36,
+    "region": 1.0,
+    "confused_with": "Turkmen"
+   },
+   "Veps": {
+    "own": 0.7,
+    "region": 0.9,
+    "confused_with": "Karelian"
+   },
+   "Yakut": {
+    "own": 1.0,
+    "region": 1.0,
+    "confused_with": null
+   },
+   "Yukagir_Tundra": {
+    "own": 0.5,
+    "region": 1.0,
+    "confused_with": "Evenk_Transbaikal"
+   }
+  }
+ },
+ "Q_mean": {
+  "Abkhasian": {
+   "n_europe": 0.1229,
+   "s_europe": 0.0843,
+   "w_asia": 0.7557,
+   "s_asia": 0.0291,
+   "siberia": 0.0033,
+   "e_asia": 0.0014,
+   "americas": 0.0033,
+   "africa": 0.0001
+  },
+  "Adygei": {
+   "n_europe": 0.2649,
+   "s_europe": 0.0776,
+   "w_asia": 0.571,
+   "s_asia": 0.0498,
+   "siberia": 0.0121,
+   "e_asia": 0.0185,
+   "americas": 0.006,
+   "africa": 0.0
+  },
+  "Albanian": {
+   "n_europe": 0.2625,
+   "s_europe": 0.4863,
+   "w_asia": 0.2476,
+   "s_asia": 0.0,
+   "siberia": 0.0016,
+   "e_asia": 0.0,
+   "americas": 0.0005,
+   "africa": 0.0014
+  },
+  "Algerian": {
+   "n_europe": 0.0,
+   "s_europe": 0.5373,
+   "w_asia": 0.228,
+   "s_asia": 0.0,
+   "siberia": 0.0,
+   "e_asia": 0.0025,
+   "americas": 0.0,
+   "africa": 0.2321
+  },
+  "Altaian": {
+   "n_europe": 0.1921,
+   "s_europe": 0.0022,
+   "w_asia": 0.0394,
+   "s_asia": 0.0543,
+   "siberia": 0.2284,
+   "e_asia": 0.433,
+   "americas": 0.05,
+   "africa": 0.0006
+  },
+  "Altaian_Chelkan": {
+   "n_europe": 0.3273,
+   "s_europe": 0.0,
+   "w_asia": 0.0312,
+   "s_asia": 0.0585,
+   "siberia": 0.1953,
+   "e_asia": 0.3191,
+   "americas": 0.0683,
+   "africa": 0.0004
+  },
+  "Ami": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0252,
+   "siberia": 0.0,
+   "e_asia": 0.9748,
+   "americas": 0.0,
+   "africa": 0.0
+  },
+  "Armenian": {
+   "n_europe": 0.0107,
+   "s_europe": 0.274,
+   "w_asia": 0.6915,
+   "s_asia": 0.0232,
+   "siberia": 0.0004,
+   "e_asia": 0.0,
+   "americas": 0.0002,
+   "africa": 0.0
+  },
+  "Assyrian": {
+   "n_europe": 0.0051,
+   "s_europe": 0.2494,
+   "w_asia": 0.7105,
+   "s_asia": 0.0332,
+   "siberia": 0.0,
+   "e_asia": 0.0,
+   "americas": 0.0003,
+   "africa": 0.0015
+  },
+  "Atayal": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0261,
+   "siberia": 0.0,
+   "e_asia": 0.9694,
+   "americas": 0.0,
+   "africa": 0.0045
+  },
+  "Australian": {
+   "n_europe": 0.1657,
+   "s_europe": 0.0571,
+   "w_asia": 0.0004,
+   "s_asia": 0.4261,
+   "siberia": 0.0145,
+   "e_asia": 0.2513,
+   "americas": 0.0001,
+   "africa": 0.0848
+  },
+  "Azeri": {
+   "n_europe": 0.0816,
+   "s_europe": 0.1864,
+   "w_asia": 0.6034,
+   "s_asia": 0.0866,
+   "siberia": 0.0074,
+   "e_asia": 0.0285,
+   "americas": 0.004,
+   "africa": 0.002
+  },
+  "BEB": {
+   "n_europe": 0.0451,
+   "s_europe": 0.0071,
+   "w_asia": 0.0082,
+   "s_asia": 0.8134,
+   "siberia": 0.006,
+   "e_asia": 0.1098,
+   "americas": 0.0077,
+   "africa": 0.0028
+  },
+  "Balkar": {
+   "n_europe": 0.2414,
+   "s_europe": 0.0873,
+   "w_asia": 0.5604,
+   "s_asia": 0.0435,
+   "siberia": 0.0166,
+   "e_asia": 0.0384,
+   "americas": 0.0124,
+   "africa": 0.0
+  },
+  "Balochi": {
+   "n_europe": 0.1129,
+   "s_europe": 0.0007,
+   "w_asia": 0.4419,
+   "s_asia": 0.4147,
+   "siberia": 0.002,
+   "e_asia": 0.002,
+   "americas": 0.0037,
+   "africa": 0.022
+  },
+  "Bashkir": {
+   "n_europe": 0.5242,
+   "s_europe": 0.0132,
+   "w_asia": 0.0893,
+   "s_asia": 0.0491,
+   "siberia": 0.1307,
+   "e_asia": 0.1597,
+   "americas": 0.0333,
+   "africa": 0.0006
+  },
+  "Basque": {
+   "n_europe": 0.4248,
+   "s_europe": 0.5745,
+   "w_asia": 0.0,
+   "s_asia": 0.0,
+   "siberia": 0.0004,
+   "e_asia": 0.0,
+   "americas": 0.0003,
+   "africa": 0.0
+  },
+  "BedouinA": {
+   "n_europe": 0.0,
+   "s_europe": 0.3408,
+   "w_asia": 0.5327,
+   "s_asia": 0.0096,
+   "siberia": 0.0013,
+   "e_asia": 0.0014,
+   "americas": 0.0001,
+   "africa": 0.114
+  },
+  "BedouinB": {
+   "n_europe": 0.0,
+   "s_europe": 0.3179,
+   "w_asia": 0.6079,
+   "s_asia": 0.0,
+   "siberia": 0.0,
+   "e_asia": 0.0,
+   "americas": 0.0,
+   "africa": 0.0742
+  },
+  "Belarusian": {
+   "n_europe": 0.8095,
+   "s_europe": 0.1229,
+   "w_asia": 0.033,
+   "s_asia": 0.0122,
+   "siberia": 0.0078,
+   "e_asia": 0.0064,
+   "americas": 0.0081,
+   "africa": 0.0001
+  },
+  "Besermyan": {
+   "n_europe": 0.6522,
+   "s_europe": 0.0,
+   "w_asia": 0.0517,
+   "s_asia": 0.0684,
+   "siberia": 0.1345,
+   "e_asia": 0.054,
+   "americas": 0.0392,
+   "africa": 0.0
+  },
+  "Biaka": {
+   "n_europe": 0.0008,
+   "s_europe": 0.0001,
+   "w_asia": 0.0001,
+   "s_asia": 0.0033,
+   "siberia": 0.0007,
+   "e_asia": 0.0024,
+   "americas": 0.0029,
+   "africa": 0.9897
+  },
+  "Brahui": {
+   "n_europe": 0.1056,
+   "s_europe": 0.0058,
+   "w_asia": 0.4679,
+   "s_asia": 0.3915,
+   "siberia": 0.0006,
+   "e_asia": 0.0,
+   "americas": 0.0045,
+   "africa": 0.0242
+  },
+  "Bulgarian": {
+   "n_europe": 0.3991,
+   "s_europe": 0.3885,
+   "w_asia": 0.2001,
+   "s_asia": 0.0019,
+   "siberia": 0.0036,
+   "e_asia": 0.0024,
+   "americas": 0.0041,
+   "africa": 0.0003
+  },
+  "Burmese": {
+   "n_europe": 0.0026,
+   "s_europe": 0.0008,
+   "w_asia": 0.0,
+   "s_asia": 0.243,
+   "siberia": 0.0083,
+   "e_asia": 0.7318,
+   "americas": 0.0054,
+   "africa": 0.0081
+  },
+  "Burusho": {
+   "n_europe": 0.1583,
+   "s_europe": 0.0,
+   "w_asia": 0.2474,
+   "s_asia": 0.4849,
+   "siberia": 0.0181,
+   "e_asia": 0.0692,
+   "americas": 0.0217,
+   "africa": 0.0004
+  },
+  "Buryat": {
+   "n_europe": 0.0046,
+   "s_europe": 0.0004,
+   "w_asia": 0.0003,
+   "s_asia": 0.0014,
+   "siberia": 0.306,
+   "e_asia": 0.6351,
+   "americas": 0.0017,
+   "africa": 0.0506
+  },
+  "CDX": {
+   "n_europe": 0.0,
+   "s_europe": 0.0001,
+   "w_asia": 0.0,
+   "s_asia": 0.0422,
+   "siberia": 0.0,
+   "e_asia": 0.9569,
+   "americas": 0.0001,
+   "africa": 0.0006
+  },
+  "CEU": {
+   "n_europe": 0.7735,
+   "s_europe": 0.1971,
+   "w_asia": 0.0208,
+   "s_asia": 0.0022,
+   "siberia": 0.002,
+   "e_asia": 0.0007,
+   "americas": 0.0031,
+   "africa": 0.0006
+  },
+  "CHB": {
+   "n_europe": 0.0005,
+   "s_europe": 0.001,
+   "w_asia": 0.0017,
+   "s_asia": 0.0032,
+   "siberia": 0.0106,
+   "e_asia": 0.9783,
+   "americas": 0.0042,
+   "africa": 0.0004
+  },
+  "CHS": {
+   "n_europe": 0.0001,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0039,
+   "siberia": 0.0004,
+   "e_asia": 0.9947,
+   "americas": 0.0006,
+   "africa": 0.0002
+  },
+  "Cambodian": {
+   "n_europe": 0.0015,
+   "s_europe": 0.0012,
+   "w_asia": 0.0,
+   "s_asia": 0.179,
+   "siberia": 0.0,
+   "e_asia": 0.8094,
+   "americas": 0.0,
+   "africa": 0.0088
+  },
+  "Chechen": {
+   "n_europe": 0.329,
+   "s_europe": 0.0236,
+   "w_asia": 0.5595,
+   "s_asia": 0.0624,
+   "siberia": 0.0137,
+   "e_asia": 0.002,
+   "americas": 0.0098,
+   "africa": 0.0
+  },
+  "Chukchi": {
+   "n_europe": 0.0325,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.006,
+   "siberia": 0.3433,
+   "e_asia": 0.3459,
+   "americas": 0.2623,
+   "africa": 0.01
+  },
+  "Chuvash": {
+   "n_europe": 0.6514,
+   "s_europe": 0.0169,
+   "w_asia": 0.053,
+   "s_asia": 0.0384,
+   "siberia": 0.1253,
+   "e_asia": 0.0854,
+   "americas": 0.0292,
+   "africa": 0.0004
+  },
+  "Circassian": {
+   "n_europe": 0.2602,
+   "s_europe": 0.0801,
+   "w_asia": 0.55,
+   "s_asia": 0.0492,
+   "siberia": 0.0173,
+   "e_asia": 0.0358,
+   "americas": 0.0074,
+   "africa": 0.0
+  },
+  "Croatian": {
+   "n_europe": 0.5369,
+   "s_europe": 0.3174,
+   "w_asia": 0.1374,
+   "s_asia": 0.0,
+   "siberia": 0.0035,
+   "e_asia": 0.0,
+   "americas": 0.0049,
+   "africa": 0.0
+  },
+  "Cypriot": {
+   "n_europe": 0.0,
+   "s_europe": 0.4784,
+   "w_asia": 0.5165,
+   "s_asia": 0.003,
+   "siberia": 0.0,
+   "e_asia": 0.0,
+   "americas": 0.0,
+   "africa": 0.0021
+  },
+  "Czech": {
+   "n_europe": 0.7158,
+   "s_europe": 0.2108,
+   "w_asia": 0.0589,
+   "s_asia": 0.0045,
+   "siberia": 0.0032,
+   "e_asia": 0.0017,
+   "americas": 0.005,
+   "africa": 0.0
+  },
+  "Dai": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0445,
+   "siberia": 0.0,
+   "e_asia": 0.9555,
+   "americas": 0.0,
+   "africa": 0.0
+  },
+  "Daur": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0,
+   "siberia": 0.1739,
+   "e_asia": 0.8261,
+   "americas": 0.0,
+   "africa": 0.0
+  },
+  "Druze": {
+   "n_europe": 0.0023,
+   "s_europe": 0.1587,
+   "w_asia": 0.8263,
+   "s_asia": 0.0007,
+   "siberia": 0.0,
+   "e_asia": 0.0004,
+   "americas": 0.0,
+   "africa": 0.0116
+  },
+  "Dusun": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0865,
+   "siberia": 0.0,
+   "e_asia": 0.9067,
+   "americas": 0.0,
+   "africa": 0.0068
+  },
+  "ESN": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0,
+   "siberia": 0.0001,
+   "e_asia": 0.0,
+   "americas": 0.0,
+   "africa": 0.9999
+  },
+  "Egyptian": {
+   "n_europe": 0.0,
+   "s_europe": 0.3499,
+   "w_asia": 0.4867,
+   "s_asia": 0.0006,
+   "siberia": 0.0,
+   "e_asia": 0.0017,
+   "americas": 0.0,
+   "africa": 0.1612
+  },
+  "Emirati": {
+   "n_europe": 0.0028,
+   "s_europe": 0.2335,
+   "w_asia": 0.4636,
+   "s_asia": 0.1701,
+   "siberia": 0.0016,
+   "e_asia": 0.0507,
+   "americas": 0.0003,
+   "africa": 0.0774
+  },
+  "English": {
+   "n_europe": 0.7558,
+   "s_europe": 0.2274,
+   "w_asia": 0.0125,
+   "s_asia": 0.0012,
+   "siberia": 0.0008,
+   "e_asia": 0.0,
+   "americas": 0.0022,
+   "africa": 0.0
+  },
+  "Eskimo_Naukan": {
+   "n_europe": 0.02,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0118,
+   "siberia": 0.2827,
+   "e_asia": 0.3033,
+   "americas": 0.3745,
+   "africa": 0.0079
+  },
+  "Estonian": {
+   "n_europe": 0.9223,
+   "s_europe": 0.0383,
+   "w_asia": 0.0003,
+   "s_asia": 0.0052,
+   "siberia": 0.0217,
+   "e_asia": 0.0002,
+   "americas": 0.0119,
+   "africa": 0.0002
+  },
+  "Even": {
+   "n_europe": 0.219,
+   "s_europe": 0.0243,
+   "w_asia": 0.018,
+   "s_asia": 0.0083,
+   "siberia": 0.3701,
+   "e_asia": 0.3307,
+   "americas": 0.0162,
+   "africa": 0.0134
+  },
+  "Evenk_FarEast": {
+   "n_europe": 0.1423,
+   "s_europe": 0.011,
+   "w_asia": 0.0051,
+   "s_asia": 0.0109,
+   "siberia": 0.2866,
+   "e_asia": 0.5171,
+   "americas": 0.0266,
+   "africa": 0.0003
+  },
+  "Evenk_Transbaikal": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0,
+   "siberia": 0.6034,
+   "e_asia": 0.3966,
+   "americas": 0.0,
+   "africa": 0.0
+  },
+  "FIN": {
+   "n_europe": 0.897,
+   "s_europe": 0.0102,
+   "w_asia": 0.0006,
+   "s_asia": 0.0104,
+   "siberia": 0.0501,
+   "e_asia": 0.0145,
+   "americas": 0.0169,
+   "africa": 0.0002
+  },
+  "Finnish": {
+   "n_europe": 0.8829,
+   "s_europe": 0.0165,
+   "w_asia": 0.0,
+   "s_asia": 0.0192,
+   "siberia": 0.0503,
+   "e_asia": 0.0121,
+   "americas": 0.0185,
+   "africa": 0.0004
+  },
+  "French": {
+   "n_europe": 0.6191,
+   "s_europe": 0.3454,
+   "w_asia": 0.0294,
+   "s_asia": 0.0013,
+   "siberia": 0.0013,
+   "e_asia": 0.0008,
+   "americas": 0.0018,
+   "africa": 0.001
+  },
+  "GBR": {
+   "n_europe": 0.8157,
+   "s_europe": 0.1669,
+   "w_asia": 0.0125,
+   "s_asia": 0.0013,
+   "siberia": 0.0006,
+   "e_asia": 0.0004,
+   "americas": 0.0024,
+   "africa": 0.0002
+  },
+  "GIH": {
+   "n_europe": 0.0638,
+   "s_europe": 0.0017,
+   "w_asia": 0.0893,
+   "s_asia": 0.833,
+   "siberia": 0.0032,
+   "e_asia": 0.0035,
+   "americas": 0.0048,
+   "africa": 0.0008
+  },
+  "GWD": {
+   "n_europe": 0.001,
+   "s_europe": 0.0053,
+   "w_asia": 0.0016,
+   "s_asia": 0.001,
+   "siberia": 0.0005,
+   "e_asia": 0.0005,
+   "americas": 0.0006,
+   "africa": 0.9896
+  },
+  "Gagauz": {
+   "n_europe": 0.3662,
+   "s_europe": 0.3766,
+   "w_asia": 0.2352,
+   "s_asia": 0.0061,
+   "siberia": 0.0061,
+   "e_asia": 0.0038,
+   "americas": 0.0054,
+   "africa": 0.0007
+  },
+  "Georgian": {
+   "n_europe": 0.0776,
+   "s_europe": 0.1352,
+   "w_asia": 0.7732,
+   "s_asia": 0.0126,
+   "siberia": 0.0006,
+   "e_asia": 0.0006,
+   "americas": 0.0001,
+   "africa": 0.0
+  },
+  "Greek": {
+   "n_europe": 0.2302,
+   "s_europe": 0.4619,
+   "w_asia": 0.3006,
+   "s_asia": 0.0015,
+   "siberia": 0.0014,
+   "e_asia": 0.0009,
+   "americas": 0.0018,
+   "africa": 0.0017
+  },
+  "Han": {
+   "n_europe": 0.0011,
+   "s_europe": 0.0004,
+   "w_asia": 0.0017,
+   "s_asia": 0.0054,
+   "siberia": 0.0074,
+   "e_asia": 0.9809,
+   "americas": 0.0028,
+   "africa": 0.0003
+  },
+  "Hazara": {
+   "n_europe": 0.1622,
+   "s_europe": 0.0051,
+   "w_asia": 0.1903,
+   "s_asia": 0.1628,
+   "siberia": 0.0939,
+   "e_asia": 0.3611,
+   "americas": 0.0241,
+   "africa": 0.0004
+  },
+  "Hezhen": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0,
+   "siberia": 0.1854,
+   "e_asia": 0.8117,
+   "americas": 0.0029,
+   "africa": 0.0
+  },
+  "Hungarian": {
+   "n_europe": 0.6365,
+   "s_europe": 0.259,
+   "w_asia": 0.0813,
+   "s_asia": 0.0053,
+   "siberia": 0.0047,
+   "e_asia": 0.0063,
+   "americas": 0.0063,
+   "africa": 0.0005
+  },
+  "IBS": {
+   "n_europe": 0.387,
+   "s_europe": 0.5615,
+   "w_asia": 0.0376,
+   "s_asia": 0.0014,
+   "siberia": 0.0011,
+   "e_asia": 0.0008,
+   "americas": 0.001,
+   "africa": 0.0097
+  },
+  "ITU": {
+   "n_europe": 0.0139,
+   "s_europe": 0.0021,
+   "w_asia": 0.0387,
+   "s_asia": 0.9288,
+   "siberia": 0.0019,
+   "e_asia": 0.0098,
+   "americas": 0.0034,
+   "africa": 0.0015
+  },
+  "Icelandic": {
+   "n_europe": 0.913,
+   "s_europe": 0.0602,
+   "w_asia": 0.017,
+   "s_asia": 0.0029,
+   "siberia": 0.0011,
+   "e_asia": 0.0005,
+   "americas": 0.0045,
+   "africa": 0.0008
+  },
+  "Ingushian": {
+   "n_europe": 0.295,
+   "s_europe": 0.0378,
+   "w_asia": 0.577,
+   "s_asia": 0.0545,
+   "siberia": 0.0115,
+   "e_asia": 0.014,
+   "americas": 0.0102,
+   "africa": 0.0
+  },
+  "Iranian": {
+   "n_europe": 0.064,
+   "s_europe": 0.1204,
+   "w_asia": 0.6557,
+   "s_asia": 0.144,
+   "siberia": 0.0032,
+   "e_asia": 0.0033,
+   "americas": 0.0031,
+   "africa": 0.0064
+  },
+  "Italian_Central": {
+   "n_europe": 0.2104,
+   "s_europe": 0.5415,
+   "w_asia": 0.2454,
+   "s_asia": 0.0003,
+   "siberia": 0.0007,
+   "e_asia": 0.0005,
+   "americas": 0.0,
+   "africa": 0.0011
+  },
+  "Italian_North": {
+   "n_europe": 0.3007,
+   "s_europe": 0.5511,
+   "w_asia": 0.1458,
+   "s_asia": 0.0003,
+   "siberia": 0.0005,
+   "e_asia": 0.0002,
+   "americas": 0.0006,
+   "africa": 0.0007
+  },
+  "Italian_South": {
+   "n_europe": 0.1095,
+   "s_europe": 0.5438,
+   "w_asia": 0.3395,
+   "s_asia": 0.001,
+   "siberia": 0.0001,
+   "e_asia": 0.0,
+   "americas": 0.0005,
+   "africa": 0.0057
+  },
+  "JPT": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0003,
+   "siberia": 0.0263,
+   "e_asia": 0.9662,
+   "americas": 0.0071,
+   "africa": 0.0001
+  },
+  "Japanese": {
+   "n_europe": 0.0,
+   "s_europe": 0.0002,
+   "w_asia": 0.0,
+   "s_asia": 0.001,
+   "siberia": 0.0267,
+   "e_asia": 0.9644,
+   "americas": 0.0077,
+   "africa": 0.0001
+  },
+  "Jew_Ashkenazi": {
+   "n_europe": 0.117,
+   "s_europe": 0.5027,
+   "w_asia": 0.3492,
+   "s_asia": 0.0073,
+   "siberia": 0.0033,
+   "e_asia": 0.0052,
+   "americas": 0.0007,
+   "africa": 0.0146
+  },
+  "Jew_Georgian": {
+   "n_europe": 0.0032,
+   "s_europe": 0.2767,
+   "w_asia": 0.6633,
+   "s_asia": 0.054,
+   "siberia": 0.0,
+   "e_asia": 0.0,
+   "americas": 0.0012,
+   "africa": 0.0015
+  },
+  "Jew_Iranian": {
+   "n_europe": 0.0,
+   "s_europe": 0.2704,
+   "w_asia": 0.6745,
+   "s_asia": 0.0516,
+   "siberia": 0.0001,
+   "e_asia": 0.0001,
+   "americas": 0.0,
+   "africa": 0.0034
+  },
+  "Jew_Iraqi": {
+   "n_europe": 0.0,
+   "s_europe": 0.3026,
+   "w_asia": 0.6602,
+   "s_asia": 0.0242,
+   "siberia": 0.0,
+   "e_asia": 0.0,
+   "americas": 0.0,
+   "africa": 0.013
+  },
+  "Jew_Libyan": {
+   "n_europe": 0.0008,
+   "s_europe": 0.5148,
+   "w_asia": 0.4317,
+   "s_asia": 0.0008,
+   "siberia": 0.0,
+   "e_asia": 0.0,
+   "americas": 0.0,
+   "africa": 0.0519
+  },
+  "Jew_Moroccan": {
+   "n_europe": 0.0041,
+   "s_europe": 0.5721,
+   "w_asia": 0.3807,
+   "s_asia": 0.0013,
+   "siberia": 0.0,
+   "e_asia": 0.0035,
+   "americas": 0.0,
+   "africa": 0.0384
+  },
+  "Jew_Tunisian": {
+   "n_europe": 0.0,
+   "s_europe": 0.5127,
+   "w_asia": 0.4425,
+   "s_asia": 0.0,
+   "siberia": 0.0,
+   "e_asia": 0.0,
+   "americas": 0.0,
+   "africa": 0.0448
+  },
+  "Jew_Turkish": {
+   "n_europe": 0.0139,
+   "s_europe": 0.5399,
+   "w_asia": 0.42,
+   "s_asia": 0.0021,
+   "siberia": 0.0009,
+   "e_asia": 0.0015,
+   "americas": 0.0005,
+   "africa": 0.0211
+  },
+  "Jew_Yemenite": {
+   "n_europe": 0.0,
+   "s_europe": 0.3017,
+   "w_asia": 0.6343,
+   "s_asia": 0.0011,
+   "siberia": 0.0,
+   "e_asia": 0.0008,
+   "americas": 0.0,
+   "africa": 0.0621
+  },
+  "Jordanian": {
+   "n_europe": 0.0018,
+   "s_europe": 0.3358,
+   "w_asia": 0.5673,
+   "s_asia": 0.0152,
+   "siberia": 0.0024,
+   "e_asia": 0.0026,
+   "americas": 0.0005,
+   "africa": 0.0744
+  },
+  "KHV": {
+   "n_europe": 0.0001,
+   "s_europe": 0.0002,
+   "w_asia": 0.0,
+   "s_asia": 0.0569,
+   "siberia": 0.0,
+   "e_asia": 0.9416,
+   "americas": 0.0002,
+   "africa": 0.001
+  },
+  "Kabardinian": {
+   "n_europe": 0.2645,
+   "s_europe": 0.0883,
+   "w_asia": 0.5172,
+   "s_asia": 0.0554,
+   "siberia": 0.0287,
+   "e_asia": 0.0359,
+   "americas": 0.01,
+   "africa": 0.0
+  },
+  "Kalash": {
+   "n_europe": 0.2177,
+   "s_europe": 0.0,
+   "w_asia": 0.3131,
+   "s_asia": 0.4413,
+   "siberia": 0.0063,
+   "e_asia": 0.0,
+   "americas": 0.0211,
+   "africa": 0.0004
+  },
+  "Kalmyk": {
+   "n_europe": 0.0711,
+   "s_europe": 0.0072,
+   "w_asia": 0.0253,
+   "s_asia": 0.0238,
+   "siberia": 0.2172,
+   "e_asia": 0.6056,
+   "americas": 0.0229,
+   "africa": 0.027
+  },
+  "Karachai": {
+   "n_europe": 0.2322,
+   "s_europe": 0.0783,
+   "w_asia": 0.5736,
+   "s_asia": 0.0494,
+   "siberia": 0.0213,
+   "e_asia": 0.0345,
+   "americas": 0.0107,
+   "africa": 0.0
+  },
+  "Karakalpak": {
+   "n_europe": 0.2504,
+   "s_europe": 0.0253,
+   "w_asia": 0.1397,
+   "s_asia": 0.0624,
+   "siberia": 0.126,
+   "e_asia": 0.3636,
+   "americas": 0.0315,
+   "africa": 0.0012
+  },
+  "Karelian": {
+   "n_europe": 0.8776,
+   "s_europe": 0.0077,
+   "w_asia": 0.0006,
+   "s_asia": 0.0163,
+   "siberia": 0.0574,
+   "e_asia": 0.0192,
+   "americas": 0.0193,
+   "africa": 0.0018
+  },
+  "Karitiana": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0,
+   "siberia": 0.0017,
+   "e_asia": 0.0026,
+   "americas": 0.9957,
+   "africa": 0.0
+  },
+  "Kazakh": {
+   "n_europe": 0.2137,
+   "s_europe": 0.0233,
+   "w_asia": 0.1135,
+   "s_asia": 0.0515,
+   "siberia": 0.1433,
+   "e_asia": 0.4199,
+   "americas": 0.0338,
+   "africa": 0.0008
+  },
+  "Kazakh_China": {
+   "n_europe": 0.171,
+   "s_europe": 0.006,
+   "w_asia": 0.069,
+   "s_asia": 0.0526,
+   "siberia": 0.167,
+   "e_asia": 0.4955,
+   "americas": 0.0382,
+   "africa": 0.0008
+  },
+  "Ket": {
+   "n_europe": 0.3295,
+   "s_europe": 0.0008,
+   "w_asia": 0.0008,
+   "s_asia": 0.0474,
+   "siberia": 0.3662,
+   "e_asia": 0.1766,
+   "americas": 0.0786,
+   "africa": 0.0001
+  },
+  "Khakass": {
+   "n_europe": 0.2566,
+   "s_europe": 0.0,
+   "w_asia": 0.0258,
+   "s_asia": 0.0492,
+   "siberia": 0.224,
+   "e_asia": 0.3775,
+   "americas": 0.0652,
+   "africa": 0.0017
+  },
+  "Khamnegan": {
+   "n_europe": 0.0077,
+   "s_europe": 0.0,
+   "w_asia": 0.0018,
+   "s_asia": 0.0,
+   "siberia": 0.3221,
+   "e_asia": 0.6316,
+   "americas": 0.0045,
+   "africa": 0.0322
+  },
+  "Khanty": {
+   "n_europe": 0.3893,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0536,
+   "siberia": 0.3363,
+   "e_asia": 0.1514,
+   "americas": 0.0694,
+   "africa": 0.0
+  },
+  "Khmer": {
+   "n_europe": 0.0011,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.193,
+   "siberia": 0.0,
+   "e_asia": 0.7952,
+   "americas": 0.0002,
+   "africa": 0.0105
+  },
+  "Khomani": {
+   "n_europe": 0.0285,
+   "s_europe": 0.0262,
+   "w_asia": 0.0398,
+   "s_asia": 0.0284,
+   "siberia": 0.0024,
+   "e_asia": 0.0099,
+   "americas": 0.0025,
+   "africa": 0.8616
+  },
+  "Kinh_Vietnamese": {
+   "n_europe": 0.0,
+   "s_europe": 0.0006,
+   "w_asia": 0.0004,
+   "s_asia": 0.0541,
+   "siberia": 0.0,
+   "e_asia": 0.9431,
+   "americas": 0.0003,
+   "africa": 0.0015
+  },
+  "Komi_Zyrian": {
+   "n_europe": 0.7828,
+   "s_europe": 0.0169,
+   "w_asia": 0.0064,
+   "s_asia": 0.0346,
+   "siberia": 0.0937,
+   "e_asia": 0.0387,
+   "americas": 0.0265,
+   "africa": 0.0005
+  },
+  "Korean": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0005,
+   "siberia": 0.0301,
+   "e_asia": 0.967,
+   "americas": 0.0023,
+   "africa": 0.0
+  },
+  "Kumyk": {
+   "n_europe": 0.2727,
+   "s_europe": 0.0796,
+   "w_asia": 0.534,
+   "s_asia": 0.0622,
+   "siberia": 0.0164,
+   "e_asia": 0.0266,
+   "americas": 0.0084,
+   "africa": 0.0
+  },
+  "Kyrgyz_China": {
+   "n_europe": 0.1815,
+   "s_europe": 0.0078,
+   "w_asia": 0.0895,
+   "s_asia": 0.0665,
+   "siberia": 0.1481,
+   "e_asia": 0.4723,
+   "americas": 0.0344,
+   "africa": 0.0
+  },
+  "Kyrgyz_Kyrgyzstan": {
+   "n_europe": 0.1767,
+   "s_europe": 0.0108,
+   "w_asia": 0.1009,
+   "s_asia": 0.05,
+   "siberia": 0.1549,
+   "e_asia": 0.4719,
+   "americas": 0.0346,
+   "africa": 0.0002
+  },
+  "LWK": {
+   "n_europe": 0.0016,
+   "s_europe": 0.0047,
+   "w_asia": 0.0216,
+   "s_asia": 0.0073,
+   "siberia": 0.0014,
+   "e_asia": 0.0036,
+   "americas": 0.0011,
+   "africa": 0.9586
+  },
+  "Lak": {
+   "n_europe": 0.4042,
+   "s_europe": 0.0009,
+   "w_asia": 0.4886,
+   "s_asia": 0.0843,
+   "siberia": 0.003,
+   "e_asia": 0.0,
+   "americas": 0.0191,
+   "africa": 0.0
+  },
+  "Lao": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.1011,
+   "siberia": 0.0,
+   "e_asia": 0.8947,
+   "americas": 0.0,
+   "africa": 0.0043
+  },
+  "Lebanese_Christian": {
+   "n_europe": 0.0,
+   "s_europe": 0.4067,
+   "w_asia": 0.5744,
+   "s_asia": 0.0015,
+   "siberia": 0.0018,
+   "e_asia": 0.0,
+   "americas": 0.0,
+   "africa": 0.0156
+  },
+  "Lebanese_Muslim": {
+   "n_europe": 0.0,
+   "s_europe": 0.3694,
+   "w_asia": 0.571,
+   "s_asia": 0.0182,
+   "siberia": 0.0011,
+   "e_asia": 0.0029,
+   "americas": 0.0005,
+   "africa": 0.0368
+  },
+  "Lezgin": {
+   "n_europe": 0.349,
+   "s_europe": 0.0046,
+   "w_asia": 0.5553,
+   "s_asia": 0.0796,
+   "siberia": 0.0037,
+   "e_asia": 0.0,
+   "americas": 0.0077,
+   "africa": 0.0
+  },
+  "Libyan": {
+   "n_europe": 0.0,
+   "s_europe": 0.4249,
+   "w_asia": 0.3852,
+   "s_asia": 0.0001,
+   "siberia": 0.0,
+   "e_asia": 0.0035,
+   "americas": 0.0,
+   "africa": 0.1863
+  },
+  "Lithuanian": {
+   "n_europe": 0.9398,
+   "s_europe": 0.0304,
+   "w_asia": 0.0027,
+   "s_asia": 0.0102,
+   "siberia": 0.0096,
+   "e_asia": 0.0009,
+   "americas": 0.0052,
+   "africa": 0.001
+  },
+  "MSL": {
+   "n_europe": 0.0001,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0,
+   "siberia": 0.0,
+   "e_asia": 0.0,
+   "americas": 0.0001,
+   "africa": 0.9998
+  },
+  "Makrani": {
+   "n_europe": 0.0914,
+   "s_europe": 0.0035,
+   "w_asia": 0.4896,
+   "s_asia": 0.3535,
+   "siberia": 0.001,
+   "e_asia": 0.0002,
+   "americas": 0.0027,
+   "africa": 0.058
+  },
+  "Malawi_Chewa": {
+   "n_europe": 0.0001,
+   "s_europe": 0.0,
+   "w_asia": 0.0007,
+   "s_asia": 0.0001,
+   "siberia": 0.0012,
+   "e_asia": 0.0,
+   "americas": 0.0002,
+   "africa": 0.9978
+  },
+  "Malay": {
+   "n_europe": 0.0015,
+   "s_europe": 0.0009,
+   "w_asia": 0.0,
+   "s_asia": 0.2205,
+   "siberia": 0.0,
+   "e_asia": 0.7669,
+   "americas": 0.002,
+   "africa": 0.0082
+  },
+  "Maltese": {
+   "n_europe": 0.1103,
+   "s_europe": 0.5455,
+   "w_asia": 0.3138,
+   "s_asia": 0.0021,
+   "siberia": 0.0,
+   "e_asia": 0.0012,
+   "americas": 0.0007,
+   "africa": 0.0263
+  },
+  "Mandenka": {
+   "n_europe": 0.0019,
+   "s_europe": 0.005,
+   "w_asia": 0.001,
+   "s_asia": 0.001,
+   "siberia": 0.0009,
+   "e_asia": 0.0007,
+   "americas": 0.0003,
+   "africa": 0.9892
+  },
+  "Mansi": {
+   "n_europe": 0.438,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0468,
+   "siberia": 0.317,
+   "e_asia": 0.1341,
+   "americas": 0.0641,
+   "africa": 0.0
+  },
+  "Masai": {
+   "n_europe": 0.0,
+   "s_europe": 0.0845,
+   "w_asia": 0.1432,
+   "s_asia": 0.0245,
+   "siberia": 0.001,
+   "e_asia": 0.0119,
+   "americas": 0.0,
+   "africa": 0.7348
+  },
+  "Mayan": {
+   "n_europe": 0.0732,
+   "s_europe": 0.0297,
+   "w_asia": 0.0093,
+   "s_asia": 0.0072,
+   "siberia": 0.0288,
+   "e_asia": 0.0505,
+   "americas": 0.7902,
+   "africa": 0.0111
+  },
+  "Mbuti": {
+   "n_europe": 0.0002,
+   "s_europe": 0.0,
+   "w_asia": 0.0101,
+   "s_asia": 0.0041,
+   "siberia": 0.0034,
+   "e_asia": 0.0062,
+   "americas": 0.0017,
+   "africa": 0.9744
+  },
+  "Miao": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0131,
+   "siberia": 0.0,
+   "e_asia": 0.986,
+   "americas": 0.0009,
+   "africa": 0.0
+  },
+  "Micronesian": {
+   "n_europe": 0.0227,
+   "s_europe": 0.0012,
+   "w_asia": 0.0,
+   "s_asia": 0.1991,
+   "siberia": 0.0,
+   "e_asia": 0.7408,
+   "americas": 0.0017,
+   "africa": 0.0345
+  },
+  "Mixe": {
+   "n_europe": 0.0022,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0009,
+   "siberia": 0.0275,
+   "e_asia": 0.0298,
+   "americas": 0.9396,
+   "africa": 0.0
+  },
+  "Mixtec": {
+   "n_europe": 0.0468,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.007,
+   "siberia": 0.0327,
+   "e_asia": 0.064,
+   "americas": 0.8442,
+   "africa": 0.0053
+  },
+  "Moldavian": {
+   "n_europe": 0.3814,
+   "s_europe": 0.3929,
+   "w_asia": 0.2128,
+   "s_asia": 0.0038,
+   "siberia": 0.0055,
+   "e_asia": 0.0001,
+   "americas": 0.003,
+   "africa": 0.0005
+  },
+  "Mongol": {
+   "n_europe": 0.039,
+   "s_europe": 0.0052,
+   "w_asia": 0.023,
+   "s_asia": 0.0111,
+   "siberia": 0.2208,
+   "e_asia": 0.6523,
+   "americas": 0.018,
+   "africa": 0.0306
+  },
+  "Mordovian": {
+   "n_europe": 0.7793,
+   "s_europe": 0.0711,
+   "w_asia": 0.0393,
+   "s_asia": 0.0311,
+   "siberia": 0.0408,
+   "e_asia": 0.0219,
+   "americas": 0.0161,
+   "africa": 0.0004
+  },
+  "Moroccan": {
+   "n_europe": 0.0,
+   "s_europe": 0.5245,
+   "w_asia": 0.2037,
+   "s_asia": 0.0,
+   "siberia": 0.0012,
+   "e_asia": 0.0017,
+   "americas": 0.0,
+   "africa": 0.2688
+  },
+  "Mozabite": {
+   "n_europe": 0.0012,
+   "s_europe": 0.5361,
+   "w_asia": 0.1849,
+   "s_asia": 0.0,
+   "siberia": 0.0002,
+   "e_asia": 0.0023,
+   "americas": 0.0,
+   "africa": 0.2753
+  },
+  "Nanai": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0,
+   "siberia": 0.3027,
+   "e_asia": 0.6973,
+   "americas": 0.0,
+   "africa": 0.0
+  },
+  "Nasioi": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.4571,
+   "siberia": 0.0065,
+   "e_asia": 0.4387,
+   "americas": 0.003,
+   "africa": 0.0947
+  },
+  "Naxi": {
+   "n_europe": 0.0007,
+   "s_europe": 0.001,
+   "w_asia": 0.0,
+   "s_asia": 0.0407,
+   "siberia": 0.0253,
+   "e_asia": 0.9234,
+   "americas": 0.0063,
+   "africa": 0.0026
+  },
+  "Nganasan": {
+   "n_europe": 0.0014,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0002,
+   "siberia": 0.928,
+   "e_asia": 0.0582,
+   "americas": 0.0122,
+   "africa": 0.0
+  },
+  "Nivh": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0,
+   "siberia": 0.2432,
+   "e_asia": 0.7424,
+   "americas": 0.0144,
+   "africa": 0.0
+  },
+  "Nogai_Astrakhan": {
+   "n_europe": 0.2763,
+   "s_europe": 0.0406,
+   "w_asia": 0.1211,
+   "s_asia": 0.0309,
+   "siberia": 0.1291,
+   "e_asia": 0.366,
+   "americas": 0.0355,
+   "africa": 0.0005
+  },
+  "Nogai_Karachay_Cherkessia": {
+   "n_europe": 0.274,
+   "s_europe": 0.0727,
+   "w_asia": 0.3663,
+   "s_asia": 0.0536,
+   "siberia": 0.0556,
+   "e_asia": 0.1635,
+   "americas": 0.014,
+   "africa": 0.0003
+  },
+  "Nogai_Stavropol": {
+   "n_europe": 0.274,
+   "s_europe": 0.0311,
+   "w_asia": 0.1809,
+   "s_asia": 0.0524,
+   "siberia": 0.1175,
+   "e_asia": 0.3153,
+   "americas": 0.0277,
+   "africa": 0.0012
+  },
+  "Norwegian": {
+   "n_europe": 0.8874,
+   "s_europe": 0.0799,
+   "w_asia": 0.017,
+   "s_asia": 0.0052,
+   "siberia": 0.0039,
+   "e_asia": 0.0004,
+   "americas": 0.0061,
+   "africa": 0.0
+  },
+  "Orcadian": {
+   "n_europe": 0.8861,
+   "s_europe": 0.0871,
+   "w_asia": 0.0193,
+   "s_asia": 0.0014,
+   "siberia": 0.0011,
+   "e_asia": 0.0,
+   "americas": 0.0051,
+   "africa": 0.0
+  },
+  "Oroqen": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0,
+   "siberia": 0.2998,
+   "e_asia": 0.7002,
+   "americas": 0.0,
+   "africa": 0.0
+  },
+  "Ossetian": {
+   "n_europe": 0.232,
+   "s_europe": 0.0726,
+   "w_asia": 0.5969,
+   "s_asia": 0.0424,
+   "siberia": 0.0152,
+   "e_asia": 0.0328,
+   "americas": 0.008,
+   "africa": 0.0
+  },
+  "PJL": {
+   "n_europe": 0.1161,
+   "s_europe": 0.0027,
+   "w_asia": 0.129,
+   "s_asia": 0.7236,
+   "siberia": 0.0041,
+   "e_asia": 0.0115,
+   "americas": 0.0108,
+   "africa": 0.0023
+  },
+  "Palestinian": {
+   "n_europe": 0.0,
+   "s_europe": 0.3484,
+   "w_asia": 0.5571,
+   "s_asia": 0.0092,
+   "siberia": 0.0004,
+   "e_asia": 0.001,
+   "americas": 0.0001,
+   "africa": 0.0837
+  },
+  "Papuan": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.533,
+   "siberia": 0.0079,
+   "e_asia": 0.3437,
+   "americas": 0.0035,
+   "africa": 0.112
+  },
+  "Pathan": {
+   "n_europe": 0.1821,
+   "s_europe": 0.0,
+   "w_asia": 0.3028,
+   "s_asia": 0.4925,
+   "siberia": 0.0075,
+   "e_asia": 0.0009,
+   "americas": 0.0133,
+   "africa": 0.0008
+  },
+  "Philippines_Tagalog": {
+   "n_europe": 0.0104,
+   "s_europe": 0.0111,
+   "w_asia": 0.0012,
+   "s_asia": 0.0989,
+   "siberia": 0.0,
+   "e_asia": 0.8655,
+   "americas": 0.0014,
+   "africa": 0.0116
+  },
+  "Piapoco": {
+   "n_europe": 0.0097,
+   "s_europe": 0.002,
+   "w_asia": 0.0,
+   "s_asia": 0.0001,
+   "siberia": 0.0146,
+   "e_asia": 0.0516,
+   "americas": 0.9156,
+   "africa": 0.0063
+  },
+  "Pima": {
+   "n_europe": 0.0144,
+   "s_europe": 0.004,
+   "w_asia": 0.0002,
+   "s_asia": 0.0002,
+   "siberia": 0.0179,
+   "e_asia": 0.0232,
+   "americas": 0.9399,
+   "africa": 0.0001
+  },
+  "Qiang": {
+   "n_europe": 0.0006,
+   "s_europe": 0.0007,
+   "w_asia": 0.0002,
+   "s_asia": 0.0257,
+   "siberia": 0.0435,
+   "e_asia": 0.9148,
+   "americas": 0.0132,
+   "africa": 0.0014
+  },
+  "Quechua": {
+   "n_europe": 0.0768,
+   "s_europe": 0.0158,
+   "w_asia": 0.0062,
+   "s_asia": 0.0062,
+   "siberia": 0.0249,
+   "e_asia": 0.0526,
+   "americas": 0.816,
+   "africa": 0.0015
+  },
+  "Romanian": {
+   "n_europe": 0.4432,
+   "s_europe": 0.3752,
+   "w_asia": 0.1664,
+   "s_asia": 0.003,
+   "siberia": 0.0041,
+   "e_asia": 0.0037,
+   "americas": 0.0041,
+   "africa": 0.0001
+  },
+  "Russian": {
+   "n_europe": 0.8064,
+   "s_europe": 0.0908,
+   "w_asia": 0.0281,
+   "s_asia": 0.0212,
+   "siberia": 0.0288,
+   "e_asia": 0.0095,
+   "americas": 0.0141,
+   "africa": 0.0012
+  },
+  "Russian_Archangelsk_Krasnoborsky": {
+   "n_europe": 0.8355,
+   "s_europe": 0.0276,
+   "w_asia": 0.0168,
+   "s_asia": 0.0308,
+   "siberia": 0.0575,
+   "e_asia": 0.0143,
+   "americas": 0.0172,
+   "africa": 0.0003
+  },
+  "Russian_Archangelsk_Leshukonsky": {
+   "n_europe": 0.8087,
+   "s_europe": 0.0137,
+   "w_asia": 0.0062,
+   "s_asia": 0.0133,
+   "siberia": 0.0927,
+   "e_asia": 0.0349,
+   "americas": 0.0286,
+   "africa": 0.0019
+  },
+  "Russian_Archangelsk_Pinezhsky": {
+   "n_europe": 0.8305,
+   "s_europe": 0.0176,
+   "w_asia": 0.0,
+   "s_asia": 0.03,
+   "siberia": 0.0787,
+   "e_asia": 0.02,
+   "americas": 0.0223,
+   "africa": 0.0008
+  },
+  "STU": {
+   "n_europe": 0.007,
+   "s_europe": 0.0034,
+   "w_asia": 0.0205,
+   "s_asia": 0.9421,
+   "siberia": 0.0037,
+   "e_asia": 0.0175,
+   "americas": 0.003,
+   "africa": 0.0029
+  },
+  "Saharawi": {
+   "n_europe": 0.0,
+   "s_europe": 0.5555,
+   "w_asia": 0.1821,
+   "s_asia": 0.0,
+   "siberia": 0.0,
+   "e_asia": 0.0011,
+   "americas": 0.0,
+   "africa": 0.2613
+  },
+  "Sardinian": {
+   "n_europe": 0.0,
+   "s_europe": 0.9988,
+   "w_asia": 0.0012,
+   "s_asia": 0.0,
+   "siberia": 0.0,
+   "e_asia": 0.0,
+   "americas": 0.0,
+   "africa": 0.0
+  },
+  "Saudi": {
+   "n_europe": 0.0,
+   "s_europe": 0.2941,
+   "w_asia": 0.6376,
+   "s_asia": 0.0061,
+   "siberia": 0.0,
+   "e_asia": 0.0012,
+   "americas": 0.0,
+   "africa": 0.061
+  },
+  "Selkup": {
+   "n_europe": 0.304,
+   "s_europe": 0.0017,
+   "w_asia": 0.0018,
+   "s_asia": 0.0448,
+   "siberia": 0.3903,
+   "e_asia": 0.1805,
+   "americas": 0.0765,
+   "africa": 0.0004
+  },
+  "Serbian_Serb": {
+   "n_europe": 0.506,
+   "s_europe": 0.3346,
+   "w_asia": 0.149,
+   "s_asia": 0.0007,
+   "siberia": 0.0045,
+   "e_asia": 0.0014,
+   "americas": 0.0037,
+   "africa": 0.0001
+  },
+  "She": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0018,
+   "siberia": 0.0,
+   "e_asia": 0.998,
+   "americas": 0.0003,
+   "africa": 0.0
+  },
+  "Sicilian": {
+   "n_europe": 0.1265,
+   "s_europe": 0.5529,
+   "w_asia": 0.301,
+   "s_asia": 0.0065,
+   "siberia": 0.001,
+   "e_asia": 0.0007,
+   "americas": 0.0001,
+   "africa": 0.0113
+  },
+  "Sindhi_Pakistan": {
+   "n_europe": 0.1376,
+   "s_europe": 0.0,
+   "w_asia": 0.2729,
+   "s_asia": 0.5728,
+   "siberia": 0.0046,
+   "e_asia": 0.0012,
+   "americas": 0.0092,
+   "africa": 0.0018
+  },
+  "Somali": {
+   "n_europe": 0.0,
+   "s_europe": 0.1482,
+   "w_asia": 0.2657,
+   "s_asia": 0.0111,
+   "siberia": 0.0,
+   "e_asia": 0.0088,
+   "americas": 0.0005,
+   "africa": 0.5655
+  },
+  "Spanish": {
+   "n_europe": 0.3947,
+   "s_europe": 0.5539,
+   "w_asia": 0.0415,
+   "s_asia": 0.0008,
+   "siberia": 0.0011,
+   "e_asia": 0.0009,
+   "americas": 0.0007,
+   "africa": 0.0065
+  },
+  "Surui": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0,
+   "siberia": 0.0,
+   "e_asia": 0.0,
+   "americas": 1.0,
+   "africa": 0.0
+  },
+  "Syrian": {
+   "n_europe": 0.0,
+   "s_europe": 0.3199,
+   "w_asia": 0.5689,
+   "s_asia": 0.0292,
+   "siberia": 0.0013,
+   "e_asia": 0.0027,
+   "americas": 0.0023,
+   "africa": 0.0757
+  },
+  "TSI": {
+   "n_europe": 0.2254,
+   "s_europe": 0.586,
+   "w_asia": 0.1874,
+   "s_asia": 0.0,
+   "siberia": 0.0003,
+   "e_asia": 0.0004,
+   "americas": 0.0004,
+   "africa": 0.0002
+  },
+  "Tabasaran": {
+   "n_europe": 0.3802,
+   "s_europe": 0.0063,
+   "w_asia": 0.5153,
+   "s_asia": 0.0755,
+   "siberia": 0.0084,
+   "e_asia": 0.0002,
+   "americas": 0.014,
+   "africa": 0.0
+  },
+  "Tajik": {
+   "n_europe": 0.3,
+   "s_europe": 0.0091,
+   "w_asia": 0.3615,
+   "s_asia": 0.1968,
+   "siberia": 0.0328,
+   "e_asia": 0.0768,
+   "americas": 0.0223,
+   "africa": 0.0007
+  },
+  "Tajik_Pamiri": {
+   "n_europe": 0.3651,
+   "s_europe": 0.0,
+   "w_asia": 0.309,
+   "s_asia": 0.2622,
+   "siberia": 0.0179,
+   "e_asia": 0.013,
+   "americas": 0.0328,
+   "africa": 0.0
+  },
+  "Tatar_Astrakhan": {
+   "n_europe": 0.3853,
+   "s_europe": 0.0486,
+   "w_asia": 0.1256,
+   "s_asia": 0.0408,
+   "siberia": 0.1118,
+   "e_asia": 0.258,
+   "americas": 0.0274,
+   "africa": 0.0025
+  },
+  "Tatar_Kazan": {
+   "n_europe": 0.6107,
+   "s_europe": 0.0377,
+   "w_asia": 0.1067,
+   "s_asia": 0.0406,
+   "siberia": 0.084,
+   "e_asia": 0.0897,
+   "americas": 0.0297,
+   "africa": 0.0008
+  },
+  "Tatar_Mishar": {
+   "n_europe": 0.6554,
+   "s_europe": 0.087,
+   "w_asia": 0.0619,
+   "s_asia": 0.0336,
+   "siberia": 0.0619,
+   "e_asia": 0.0813,
+   "americas": 0.0183,
+   "africa": 0.0004
+  },
+  "Tatar_Siberian": {
+   "n_europe": 0.3997,
+   "s_europe": 0.001,
+   "w_asia": 0.0896,
+   "s_asia": 0.0574,
+   "siberia": 0.1663,
+   "e_asia": 0.2424,
+   "americas": 0.0432,
+   "africa": 0.0004
+  },
+  "Thai": {
+   "n_europe": 0.0039,
+   "s_europe": 0.0083,
+   "w_asia": 0.0,
+   "s_asia": 0.2028,
+   "siberia": 0.0,
+   "e_asia": 0.7778,
+   "americas": 0.0001,
+   "africa": 0.007
+  },
+  "Tibetan": {
+   "n_europe": 0.0077,
+   "s_europe": 0.0026,
+   "w_asia": 0.0027,
+   "s_asia": 0.0697,
+   "siberia": 0.0597,
+   "e_asia": 0.8394,
+   "americas": 0.0143,
+   "africa": 0.0039
+  },
+  "Tofalar": {
+   "n_europe": 0.0269,
+   "s_europe": 0.0,
+   "w_asia": 0.0003,
+   "s_asia": 0.0045,
+   "siberia": 0.4784,
+   "e_asia": 0.4593,
+   "americas": 0.0102,
+   "africa": 0.0205
+  },
+  "Tu": {
+   "n_europe": 0.0283,
+   "s_europe": 0.0037,
+   "w_asia": 0.0154,
+   "s_asia": 0.0403,
+   "siberia": 0.0448,
+   "e_asia": 0.8528,
+   "americas": 0.0109,
+   "africa": 0.0039
+  },
+  "Tubalar": {
+   "n_europe": 0.3222,
+   "s_europe": 0.0,
+   "w_asia": 0.022,
+   "s_asia": 0.0776,
+   "siberia": 0.1842,
+   "e_asia": 0.3275,
+   "americas": 0.0663,
+   "africa": 0.0002
+  },
+  "Tujia": {
+   "n_europe": 0.0,
+   "s_europe": 0.0004,
+   "w_asia": 0.0002,
+   "s_asia": 0.0092,
+   "siberia": 0.0023,
+   "e_asia": 0.9866,
+   "americas": 0.0001,
+   "africa": 0.0012
+  },
+  "Tunisian": {
+   "n_europe": 0.0,
+   "s_europe": 0.4898,
+   "w_asia": 0.2894,
+   "s_asia": 0.0013,
+   "siberia": 0.0,
+   "e_asia": 0.004,
+   "americas": 0.0,
+   "africa": 0.2155
+  },
+  "Turkish": {
+   "n_europe": 0.1007,
+   "s_europe": 0.2977,
+   "w_asia": 0.4851,
+   "s_asia": 0.0427,
+   "siberia": 0.0234,
+   "e_asia": 0.0421,
+   "americas": 0.0048,
+   "africa": 0.0034
+  },
+  "Turkmen": {
+   "n_europe": 0.2229,
+   "s_europe": 0.0306,
+   "w_asia": 0.3128,
+   "s_asia": 0.1251,
+   "siberia": 0.0855,
+   "e_asia": 0.2004,
+   "americas": 0.0224,
+   "africa": 0.0003
+  },
+  "Tuvinian": {
+   "n_europe": 0.0367,
+   "s_europe": 0.0007,
+   "w_asia": 0.005,
+   "s_asia": 0.0094,
+   "siberia": 0.3373,
+   "e_asia": 0.5481,
+   "americas": 0.0139,
+   "africa": 0.049
+  },
+  "Udmurt": {
+   "n_europe": 0.6458,
+   "s_europe": 0.0,
+   "w_asia": 0.023,
+   "s_asia": 0.0666,
+   "siberia": 0.1575,
+   "e_asia": 0.0665,
+   "americas": 0.0397,
+   "africa": 0.0008
+  },
+  "Ukrainian": {
+   "n_europe": 0.7522,
+   "s_europe": 0.1664,
+   "w_asia": 0.0454,
+   "s_asia": 0.0108,
+   "siberia": 0.0112,
+   "e_asia": 0.003,
+   "americas": 0.0096,
+   "africa": 0.0014
+  },
+  "Ukrainian_North": {
+   "n_europe": 0.7881,
+   "s_europe": 0.1416,
+   "w_asia": 0.0404,
+   "s_asia": 0.0077,
+   "siberia": 0.0108,
+   "e_asia": 0.0051,
+   "americas": 0.0062,
+   "africa": 0.0002
+  },
+  "Ulchi": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0,
+   "siberia": 0.3038,
+   "e_asia": 0.6938,
+   "americas": 0.0024,
+   "africa": 0.0
+  },
+  "Uyghur": {
+   "n_europe": 0.1956,
+   "s_europe": 0.0099,
+   "w_asia": 0.173,
+   "s_asia": 0.1349,
+   "siberia": 0.0728,
+   "e_asia": 0.3826,
+   "americas": 0.0312,
+   "africa": 0.0
+  },
+  "Uzbek": {
+   "n_europe": 0.2444,
+   "s_europe": 0.0193,
+   "w_asia": 0.2466,
+   "s_asia": 0.1337,
+   "siberia": 0.0818,
+   "e_asia": 0.2485,
+   "americas": 0.0242,
+   "africa": 0.0014
+  },
+  "Veps": {
+   "n_europe": 0.8655,
+   "s_europe": 0.0067,
+   "w_asia": 0.0012,
+   "s_asia": 0.0182,
+   "siberia": 0.0705,
+   "e_asia": 0.0155,
+   "americas": 0.022,
+   "africa": 0.0004
+  },
+  "Xibo": {
+   "n_europe": 0.0324,
+   "s_europe": 0.0018,
+   "w_asia": 0.0114,
+   "s_asia": 0.0051,
+   "siberia": 0.1064,
+   "e_asia": 0.8289,
+   "americas": 0.014,
+   "africa": 0.0001
+  },
+  "YRI": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0,
+   "siberia": 0.0001,
+   "e_asia": 0.0,
+   "americas": 0.0,
+   "africa": 0.9998
+  },
+  "Yakut": {
+   "n_europe": 0.0152,
+   "s_europe": 0.003,
+   "w_asia": 0.007,
+   "s_asia": 0.0076,
+   "siberia": 0.3882,
+   "e_asia": 0.538,
+   "americas": 0.0155,
+   "africa": 0.0255
+  },
+  "Yemeni_Highlands": {
+   "n_europe": 0.0,
+   "s_europe": 0.2915,
+   "w_asia": 0.6087,
+   "s_asia": 0.0039,
+   "siberia": 0.0001,
+   "e_asia": 0.0018,
+   "americas": 0.0001,
+   "africa": 0.094
+  },
+  "Yi": {
+   "n_europe": 0.0,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0416,
+   "siberia": 0.023,
+   "e_asia": 0.9253,
+   "americas": 0.0092,
+   "africa": 0.001
+  },
+  "Yugur": {
+   "n_europe": 0.0189,
+   "s_europe": 0.0079,
+   "w_asia": 0.0139,
+   "s_asia": 0.0211,
+   "siberia": 0.0339,
+   "e_asia": 0.8921,
+   "americas": 0.011,
+   "africa": 0.0012
+  },
+  "Yukagir_Tundra": {
+   "n_europe": 0.0036,
+   "s_europe": 0.0,
+   "w_asia": 0.0,
+   "s_asia": 0.0015,
+   "siberia": 0.4998,
+   "e_asia": 0.4057,
+   "americas": 0.0882,
+   "africa": 0.0012
+  },
+  "Zapotec": {
+   "n_europe": 0.0445,
+   "s_europe": 0.0002,
+   "w_asia": 0.0004,
+   "s_asia": 0.0102,
+   "siberia": 0.0346,
+   "e_asia": 0.0569,
+   "americas": 0.8526,
+   "africa": 0.0005
+  }
+ }
+}
